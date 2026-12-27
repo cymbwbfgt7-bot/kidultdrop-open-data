@@ -1,0 +1,3478 @@
+{
+  "meta": {
+    "name": "KIDULT DROP Open Data — 2027 Release Calendar (레고·피규어·가챠·쿠지·게임·카드)",
+    "description": "홍대·성수 등 오프라인 매장이 아닌 '신제품 발매 일정' 데이터. 레고·피규어·건프라·가챠·쿠지·게임·TCG 카드의 발매일·정가·공식 출처를 담았다. 공식 출처 URL이 없는 항목은 source_url이 null이다.",
+    "publisher": "KIDULT DROP (키덜트드롭)",
+    "website": "https://kidultdrop.com/",
+    "source_page": "https://kidultdrop.com/cal/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "KIDULT DROP (키덜트드롭), https://kidultdrop.com/",
+    "version": "1.0.0",
+    "date_published": "2026-12-27",
+    "source_updated": "2026-12-27",
+    "count": 382,
+    "first_release_date": "2027-01",
+    "last_release_date": "2027-06",
+    "category_counts": {
+      "card": 3,
+      "figure": 102,
+      "gacha": 69,
+      "game": 52,
+      "lego": 156
+    },
+    "date_precision": {
+      "day": 261,
+      "month": 121
+    },
+    "fields": {
+      "title": "제품·작품 제목 (한국어 원문)",
+      "category": "gacha | lego | figure | game | card",
+      "release_date": "발매일 (KST). YYYY-MM-DD = 확정일, YYYY-MM = 월 단위(일정 미정)",
+      "price_krw": "원화 정가 (정수, 원) · 없으면 null",
+      "price_jpy": "엔화 정가 (정수, 엔) · 없으면 null (가챠·쿠지는 1회 가격)",
+      "note": "정가 기준·피스 수·발매 정보 등 원문 메모",
+      "source_url": "제조사·공식몰 출처 URL · 없으면 null (제휴 링크 아님)"
+    }
+  },
+  "releases": [
+    {
+      "title": "30MF 다크네빌 아크나이트",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 3300,
+      "note": "일본 정가 · ¥3,300",
+      "source_url": "https://bandai-hobby.net/item/01_7360/"
+    },
+    {
+      "title": "30MM 1/144 EXM-E7b 스피나티아(비스트 사양)",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 1870,
+      "note": "일본 정가 · ¥1,870",
+      "source_url": "https://bandai-hobby.net/item/01_7358/"
+    },
+    {
+      "title": "30MM 1/144 eEXM-17RE 알트리파인",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 2530,
+      "note": "일본 정가 · ¥2,530",
+      "source_url": "https://bandai-hobby.net/item/01_7359/"
+    },
+    {
+      "title": "30MS 히다 미코토",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 4180,
+      "note": "일본 정가 · ¥4,180",
+      "source_url": "https://bandai-hobby.net/item/01_7362/"
+    },
+    {
+      "title": "3식 기류 (중무장형/고기동형) -무비 그래픽 플러스-",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 19800,
+      "note": "일본 정가 · ¥19,800",
+      "source_url": "https://tamashiiweb.com/products/15902"
+    },
+    {
+      "title": "FULL MECHANICS 1/100 그레이즈 아인",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": 85800,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥7,150",
+      "source_url": null
+    },
+    {
+      "title": "Figuarts mini 카가리 유라 아스하",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 3850,
+      "note": "일본 정가 · ¥3,850",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "HG 1/144 건담 헬릭스",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": 33000,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥2,750",
+      "source_url": null
+    },
+    {
+      "title": "HG 1/144 스트라이크 프리덤 건담 SEED FREEDOM ZERO Ver.",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": 35640,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥2,970",
+      "source_url": null
+    },
+    {
+      "title": "HG 뉴 타마마로보",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 3080,
+      "note": "일본 정가 · ¥3,080",
+      "source_url": "https://bandai-hobby.net/item/01_7287/"
+    },
+    {
+      "title": "METAL BUILD 건담 듀나메스",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 33000,
+      "note": "일본 정가 · ¥33,000",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "METAL BUILD 스트라이크 건담 ENGINEERING EDITION",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 19800,
+      "note": "일본 정가 · ¥19,800",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "METAL ROBOT혼 인피니트 저스티스 건담(SEED FREEDOM ZERO Ver.)",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 19800,
+      "note": "일본 정가 · ¥19,800",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "METAL STRUCTURE 해체공장기 RX-178 건담 Mk-II(에우고 사양)",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 137500,
+      "note": "일본 정가 · ¥137,500",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "ROBOT혼 후치코마",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 16500,
+      "note": "일본 정가 · ¥16,500",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "S.H.Figuarts 가면라이더 던",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 8800,
+      "note": "일본 정가 · ¥8,800",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "S.H.Figuarts 가츠(광전사의 갑주)",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 10450,
+      "note": "일본 정가 · ¥10,450",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "S.H.Figuarts 샹크스 -마린포드 정상결전-",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "S.H.Figuarts 얼티밋 오반 SUPER HERO",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 4400,
+      "note": "일본 정가 · ¥4,400",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "S.H.Figuarts 초사이어인3 베지터 -DAIMA-",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 8800,
+      "note": "일본 정가 · ¥8,800",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "S.H.Figuarts 캡틴 아메리카(어벤져스/둠스데이)",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 16500,
+      "note": "일본 정가 · ¥16,500",
+      "source_url": "https://www.bandaispirits.co.jp/products/calendar/"
+    },
+    {
+      "title": "나루토 -호카게의 의지-",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 8250,
+      "note": "일본 정가 · ¥8,250",
+      "source_url": "https://tamashiiweb.com/products/15910"
+    },
+    {
+      "title": "초합금 CHOGOKIN LABUBU",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 24200,
+      "note": "일본 정가 · ¥24,200",
+      "source_url": "https://tamashiiweb.com/item/15944/"
+    },
+    {
+      "title": "초합금 하로키티 2.0",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 11000,
+      "note": "일본 정가 · ¥11,000",
+      "source_url": "https://tamashiiweb.com/products/15918"
+    },
+    {
+      "title": "쵸소",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/15961"
+    },
+    {
+      "title": "쿠사나기 모토코",
+      "category": "figure",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/15964"
+    },
+    {
+      "title": "가샤폰 aespa 미니어처 패키지 참",
+      "category": "gacha",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 로봇 파르타 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 캡슐 토르소 마법기사 레이어스",
+      "category": "gacha",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582769935084000"
+    },
+    {
+      "title": "가샤폰 콩가샤본 「점프SQ 코믹스 컬렉션」",
+      "category": "gacha",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "슬라임 랜처 2",
+      "category": "game",
+      "release_date": "2027-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "레고 F1® Alpine과 Cadillac 레이스카",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 99피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60526"
+    },
+    {
+      "title": "레고 F1® 드라이버와 Mercedes-AMG 레이스카",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 18900,
+      "price_jpy": null,
+      "note": "한국 정가 · 86피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60530"
+    },
+    {
+      "title": "레고 F1® 트럭과 RB22, VCARB, Haas F1® 레이스카",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 179900,
+      "price_jpy": null,
+      "note": "한국 정가 · 1,276피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60528"
+    },
+    {
+      "title": "레고 F1® 피트월, 그리고 Williams와 Aston Martin F1® 레이스카",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 89900,
+      "price_jpy": null,
+      "note": "한국 정가 · 528피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60527"
+    },
+    {
+      "title": "레고 Ferrari F80 자동차",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 379900,
+      "price_jpy": null,
+      "note": "한국 정가 · 2,689피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42248"
+    },
+    {
+      "title": "레고 Lamborghini Fenomeno 슈퍼 스포츠카",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 280피스",
+      "source_url": "https://www.lego.com/ko-kr/product/77280"
+    },
+    {
+      "title": "레고 Monster Jam™ Classroom Crusher™ 풀백",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 320피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42246"
+    },
+    {
+      "title": "레고 Monster Jam™ DinoSPIKE™ 풀백",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 249피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42247"
+    },
+    {
+      "title": "레고 P-1000",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 129900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/p-1000-77084"
+    },
+    {
+      "title": "레고 Vincent van Gogh – 꽃피는 아몬드 나무",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 299900,
+      "price_jpy": null,
+      "note": "Van Gogh Almond Blossom · 2,903피스",
+      "source_url": "https://www.lego.com/ko-kr/product/vincent-van-gogh-almond-blossom-31222"
+    },
+    {
+      "title": "레고 강아지 Swiftii",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 137피스",
+      "source_url": "https://www.lego.com/ko-kr/product/34104"
+    },
+    {
+      "title": "레고 강아지 패션쇼",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 225피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42712"
+    },
+    {
+      "title": "레고 개비의 매직 하우스와 두지의 도그 하우스",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 133피스",
+      "source_url": "https://www.lego.com/ko-kr/product/11227"
+    },
+    {
+      "title": "레고 경찰 트럭과 위장 경찰차",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 89900,
+      "price_jpy": null,
+      "note": "한국 정가 · 563피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60534"
+    },
+    {
+      "title": "레고 경찰 헬리콥터 탈옥",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 211피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60533"
+    },
+    {
+      "title": "레고 경찰차 추격전",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 103피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60532"
+    },
+    {
+      "title": "레고 고속 전동 열차",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 259900,
+      "price_jpy": null,
+      "note": "한국 정가 · 1,205피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60536"
+    },
+    {
+      "title": "레고 고양이 Charlii",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 135피스",
+      "source_url": "https://www.lego.com/ko-kr/product/34103"
+    },
+    {
+      "title": "레고 고양이와 강아지 마법 성",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 59900,
+      "price_jpy": null,
+      "note": "한국 정가 · 283피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43314"
+    },
+    {
+      "title": "레고 구아코의 타코",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/guacos-tacos-77088"
+    },
+    {
+      "title": "레고 귀여운 도시락",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 274피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31397"
+    },
+    {
+      "title": "레고 귀여운 동물들: 아기 펭귄",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 190피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31395"
+    },
+    {
+      "title": "레고 귀여운 동물들: 장난꾸러기 토끼",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 244피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31400"
+    },
+    {
+      "title": "레고 그리핀도르 휴게실",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Gryffindor Common Room · 738피스",
+      "source_url": "https://www.lego.com/ko-kr/product/76482"
+    },
+    {
+      "title": "레고 네더 요새",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 74900,
+      "price_jpy": null,
+      "note": "한국 정가 · 433피스",
+      "source_url": "https://www.lego.com/ko-kr/product/21605"
+    },
+    {
+      "title": "레고 녹색 스턴트 비행기",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 79피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60516"
+    },
+    {
+      "title": "레고 다스베이더 2 in 1 월아트",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 99900,
+      "price_jpy": null,
+      "note": "한국 정가 · 628피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 대결전: 스파이더맨 vs. 그린 고블린",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 240피스",
+      "source_url": "https://www.lego.com/ko-kr/product/67004"
+    },
+    {
+      "title": "레고 대형 루크 스카이워커 미니피겨",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가 · 981피스",
+      "source_url": "https://www.lego.com/ko-kr/product/75482"
+    },
+    {
+      "title": "레고 더 레고 밴",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "The LEGO Van · 70피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60513"
+    },
+    {
+      "title": "레고 덤프트럭, 불도저, 레미콘트럭",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 107피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60517"
+    },
+    {
+      "title": "레고 돼지",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 59900,
+      "price_jpy": null,
+      "note": "한국 정가 · 397피스",
+      "source_url": "https://www.lego.com/ko-kr/product/21604"
+    },
+    {
+      "title": "레고 두근두근 네가 좋아",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 274피스",
+      "source_url": "https://www.lego.com/ko-kr/product/11518"
+    },
+    {
+      "title": "레고 듄: 아라키스의 샤이-훌루드",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Icons Dune Shai-Hulud Sandworm of Arrakis · 1,837피스",
+      "source_url": "https://www.lego.com/ko-kr/product/11392"
+    },
+    {
+      "title": "레고 드래곤 전함",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 199900,
+      "price_jpy": null,
+      "note": "한국 정가 · 1,282피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71883"
+    },
+    {
+      "title": "레고 레이디와 트램프",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Lady and the Tramp · 1,044피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43324"
+    },
+    {
+      "title": "레고 레이스카 vs. 스피드보트",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 49900,
+      "price_jpy": null,
+      "note": "한국 정가 · 249피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60521"
+    },
+    {
+      "title": "레고 로이드 vs 라스 스피너 배틀",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/lloyd-vs-ras-spinner-battle-71875"
+    },
+    {
+      "title": "레고 루이지 vs. 쿠파주니어",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/mario-kart-luigi-bowser-jrs-race-72056"
+    },
+    {
+      "title": "레고 루크 스카이워커의 X-윙 마이크로파이터",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 120피스",
+      "source_url": "https://www.lego.com/ko-kr/product/75463"
+    },
+    {
+      "title": "레고 마리오와 레이스",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/mario-kart-racing-with-mario-72054"
+    },
+    {
+      "title": "레고 마리오의 토관 점프!",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/marios-pipe-jump-72052"
+    },
+    {
+      "title": "레고 마리오의 해변 어드벤처",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/marios-beach-adventures-72055"
+    },
+    {
+      "title": "레고 마법의 인어",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 245피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31396"
+    },
+    {
+      "title": "레고 마블 라이벌즈: 땅상어 제프",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 74900,
+      "price_jpy": null,
+      "note": "한국 정가 · 495피스",
+      "source_url": "https://www.lego.com/ko-kr/product/67023"
+    },
+    {
+      "title": "레고 마블 스카이라인",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가 · 1,261피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 마블 왓 이프…? 닥터 스트레인지 슈프림",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가 · 814피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 마이크로 사이버 우주선",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 126피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31399"
+    },
+    {
+      "title": "레고 마이티 머신 시리즈 2",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Mighty Machines Series 2 · 랜덤 1종",
+      "source_url": "https://www.lego.com/ko-kr/product/42243"
+    },
+    {
+      "title": "레고 맛있는 도넛 트럭",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 94피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42713"
+    },
+    {
+      "title": "레고 멋진 스케이트보드 데크 아트",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 244피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31403"
+    },
+    {
+      "title": "레고 메카 슈퍼 로봇",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 222피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31398"
+    },
+    {
+      "title": "레고 모듈식 경찰서와 경찰차",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가 · 1,124피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60535"
+    },
+    {
+      "title": "레고 무스타파 결투",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 59900,
+      "price_jpy": null,
+      "note": "한국 정가 · 372피스",
+      "source_url": "https://www.lego.com/ko-kr/product/75470"
+    },
+    {
+      "title": "레고 뮤직 데코: 아름다운 핑크 기타",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 59900,
+      "price_jpy": null,
+      "note": "한국 정가 · 394피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31404"
+    },
+    {
+      "title": "레고 반란군 Y-윙 스타파이터",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 119900,
+      "price_jpy": null,
+      "note": "한국 정가 · 676피스",
+      "source_url": "https://www.lego.com/ko-kr/product/75478"
+    },
+    {
+      "title": "레고 반려동물 돌봄 센터",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 74900,
+      "price_jpy": null,
+      "note": "한국 정가 · 366피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42709"
+    },
+    {
+      "title": "레고 반지의 제왕: 영웅과 악당 피겨",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 59900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/the-lord-of-the-rings-heroes-villains-figures-40995"
+    },
+    {
+      "title": "레고 배트맨 2 배트모빌과 오리",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 89900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/batman-returns-batmobile-duck-67008"
+    },
+    {
+      "title": "레고 배트맨 피겨 10주년 기념",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 59900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/batman-figures-10th-anniversary-40994"
+    },
+    {
+      "title": "레고 벚꽃 가지",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 405피스",
+      "source_url": "https://www.lego.com/ko-kr/product/11516"
+    },
+    {
+      "title": "레고 베스핀 결투",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 119900,
+      "price_jpy": null,
+      "note": "한국 정가 · 718피스",
+      "source_url": "https://www.lego.com/ko-kr/product/75480"
+    },
+    {
+      "title": "레고 변신 드래곤 가르도즈",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 129900,
+      "price_jpy": null,
+      "note": "한국 정가 · 757피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71882"
+    },
+    {
+      "title": "레고 블레이즈 배틀 아레나",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 182피스",
+      "source_url": "https://www.lego.com/ko-kr/product/21602"
+    },
+    {
+      "title": "레고 빙글빙글 엘사",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 98피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43308"
+    },
+    {
+      "title": "레고 빙글빙글 올라프",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 97피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43309"
+    },
+    {
+      "title": "레고 사랑의 하트",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 18900,
+      "price_jpy": null,
+      "note": "한국 정가 · 158피스",
+      "source_url": "https://www.lego.com/ko-kr/product/40977"
+    },
+    {
+      "title": "레고 사막 버기카",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 113피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42244"
+    },
+    {
+      "title": "레고 삼림 공격",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 66피스",
+      "source_url": "https://www.lego.com/ko-kr/product/21599"
+    },
+    {
+      "title": "레고 생일 파자마 파티",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 313피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42726"
+    },
+    {
+      "title": "레고 생일 파티 케이크",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 158피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42714"
+    },
+    {
+      "title": "레고 설리, 마이크, 부",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가 · 1,052피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43340"
+    },
+    {
+      "title": "레고 성의 마상 창 대결",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 89900,
+      "price_jpy": null,
+      "note": "한국 정가 · 442피스",
+      "source_url": "https://www.lego.com/ko-kr/product/21606"
+    },
+    {
+      "title": "레고 세계의 동물 탐험: 열대 마코앵무새",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 326피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31401"
+    },
+    {
+      "title": "레고 소방, 경찰, 건설 퍼레이드 트럭",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 274피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60541"
+    },
+    {
+      "title": "레고 스마트 플레이 올인원 액티베이터",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "SMART Play All-in-One Activator · 81피스",
+      "source_url": "https://www.lego.com/ko-kr/product/72118"
+    },
+    {
+      "title": "레고 스칼렛 스파이더 로봇 vs. 래셔",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 146피스",
+      "source_url": "https://www.lego.com/ko-kr/product/67002"
+    },
+    {
+      "title": "레고 스톰트루퍼 (컨셉 아트) 헬멧",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 119900,
+      "price_jpy": null,
+      "note": "한국 정가 · 832피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 스파이더맨 3 로고: 2in1",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 79900,
+      "price_jpy": null,
+      "note": "한국 정가 · 480피스",
+      "source_url": "https://www.lego.com/ko-kr/product/67022"
+    },
+    {
+      "title": "레고 스파이더맨 대 데모고블린",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 82피스",
+      "source_url": "https://www.lego.com/ko-kr/product/67001"
+    },
+    {
+      "title": "레고 스파이디 몬스터 트럭 vs. 그린 고블린",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 86피스",
+      "source_url": "https://www.lego.com/ko-kr/product/11222"
+    },
+    {
+      "title": "레고 스파이디 헬리콥터, 헐크, 일렉트로의 자동차",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 114피스",
+      "source_url": "https://www.lego.com/ko-kr/product/11223"
+    },
+    {
+      "title": "레고 시계탑",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Icons Clock Tower · 3,264피스 · 모듈러 20주년",
+      "source_url": "https://www.lego.com/ko-kr/product/11391"
+    },
+    {
+      "title": "레고 시즌 30",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 5900,
+      "price_jpy": null,
+      "note": "한국 정가 · 9피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71054"
+    },
+    {
+      "title": "레고 쓰레기 재활용 트럭",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Garbage Recycling Truck · 62피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60514"
+    },
+    {
+      "title": "레고 아기 늑대 집",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 205피스",
+      "source_url": "https://www.lego.com/ko-kr/product/21601"
+    },
+    {
+      "title": "레고 아기 판다 놀이터",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 81피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42706"
+    },
+    {
+      "title": "레고 아나킨 스카이워커의 제다이 스타파이터",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 36900,
+      "price_jpy": null,
+      "note": "한국 정가 · 160피스",
+      "source_url": "https://www.lego.com/ko-kr/product/75464"
+    },
+    {
+      "title": "레고 아름다운 나비들과 꽃",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 231피스",
+      "source_url": "https://www.lego.com/ko-kr/product/31411"
+    },
+    {
+      "title": "레고 아린의 변신 바이크",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 108피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71880"
+    },
+    {
+      "title": "레고 아이스크림 트럭",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 215피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60519"
+    },
+    {
+      "title": "레고 아캄 배트맨 배트모빌",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/arkham-batman-batmobile-67009"
+    },
+    {
+      "title": "레고 아트 디자인 스쿨",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 109900,
+      "price_jpy": null,
+      "note": "한국 정가 · 711피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42728"
+    },
+    {
+      "title": "레고 어스 로봇 배틀 유닛",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 99900,
+      "price_jpy": null,
+      "note": "한국 정가 · 733피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71889"
+    },
+    {
+      "title": "레고 엔도 배틀 팩",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 168피스",
+      "source_url": "https://www.lego.com/ko-kr/product/75476"
+    },
+    {
+      "title": "레고 엘사와 노크의 모험",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 97피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43315"
+    },
+    {
+      "title": "레고 오로라의 미니 궁전",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 132피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43310"
+    },
+    {
+      "title": "레고 오프로드 트럭",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 26900,
+      "price_jpy": null,
+      "note": "한국 정가 · 118피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60518"
+    },
+    {
+      "title": "레고 요시와 마리오 하우스",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 59900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/yoshi-at-marios-house-72057"
+    },
+    {
+      "title": "레고 우정 파티 버스",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 89900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/friendship-party-bus-42718"
+    },
+    {
+      "title": "레고 유니콘 Melodii",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 146피스",
+      "source_url": "https://www.lego.com/ko-kr/product/34101"
+    },
+    {
+      "title": "레고 이보의 닌자 도장",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 399900,
+      "price_jpy": null,
+      "note": "한국 정가 · 3,495피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 인어공주 마법 궁전",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 117피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43313"
+    },
+    {
+      "title": "레고 자스민의 미니 궁전",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 116피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43311"
+    },
+    {
+      "title": "레고 작약 꽃다발",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 79900,
+      "price_jpy": null,
+      "note": "한국 정가 · 633피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 쟌의 변신 로봇",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 74900,
+      "price_jpy": null,
+      "note": "한국 정가 · 491피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71879"
+    },
+    {
+      "title": "레고 정글 요새 스켈레톤 공격",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 175피스",
+      "source_url": "https://www.lego.com/ko-kr/product/21600"
+    },
+    {
+      "title": "레고 제이의 변신 제트기",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 59900,
+      "price_jpy": null,
+      "note": "한국 정가 · 365피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71877"
+    },
+    {
+      "title": "레고 조커 월아트 만화 표지",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 249900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/the-joker-wall-art-comic-cover-67012"
+    },
+    {
+      "title": "레고 창의적인 꽃",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 117피스",
+      "source_url": "https://www.lego.com/ko-kr/product/11229"
+    },
+    {
+      "title": "레고 창의적인 꽃 정원과 동물들",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 36900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/creative-flower-garden-with-animals-11046"
+    },
+    {
+      "title": "레고 초콜릿과 사탕 가게",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 372피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42715"
+    },
+    {
+      "title": "레고 카이의 듀얼 풀백 레이서",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 94900,
+      "price_jpy": null,
+      "note": "한국 정가 · 370피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71881"
+    },
+    {
+      "title": "레고 카이의 레드 파이어 드래곤",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 191피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71876"
+    },
+    {
+      "title": "레고 코끼리 Spriinkles",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 149피스",
+      "source_url": "https://www.lego.com/ko-kr/product/34106"
+    },
+    {
+      "title": "레고 콜 vs 사악한 콜 스피너",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 14900,
+      "price_jpy": null,
+      "note": "한국 정가 · 58피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71873"
+    },
+    {
+      "title": "레고 쿠파의 좌충우돌 레이스",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 89900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/mario-kart-bowsers-rumbling-race-72058"
+    },
+    {
+      "title": "레고 태양계 행성들의 궤도",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가 · 572피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 토끼 Sunnii",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 146피스",
+      "source_url": "https://www.lego.com/ko-kr/product/34102"
+    },
+    {
+      "title": "레고 토끼의 봄 소풍",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 184피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42708"
+    },
+    {
+      "title": "레고 파이어루이지와 엉금엉금의 요새 배틀",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/fire-luigi-vs-koopa-troopa-battle-72061"
+    },
+    {
+      "title": "레고 파이어마리오와 쿠파 성",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/fire-mario-bowsers-castle-72060"
+    },
+    {
+      "title": "레고 판다 Yummii",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 29900,
+      "price_jpy": null,
+      "note": "한국 정가 · 139피스",
+      "source_url": "https://www.lego.com/ko-kr/product/34105"
+    },
+    {
+      "title": "레고 판다 투어 버스",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 49900,
+      "price_jpy": null,
+      "note": "한국 정가 · 309피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60520"
+    },
+    {
+      "title": "레고 팝콘 툭툭",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 136피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60515"
+    },
+    {
+      "title": "레고 패밀리 돌하우스",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Family Dollhouse · 212피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42717"
+    },
+    {
+      "title": "레고 폐광 동굴 탐험",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가 · 347피스",
+      "source_url": "https://www.lego.com/ko-kr/product/21603"
+    },
+    {
+      "title": "레고 프리벳가",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Privet Drive · 545피스",
+      "source_url": "https://www.lego.com/ko-kr/product/76481"
+    },
+    {
+      "title": "레고 하트레이크 시티 쇼핑몰",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가 · 843피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 해리, 드레이코, 해그리드 피겨",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 36900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/harry-draco-and-hagrid-figures-40992"
+    },
+    {
+      "title": "레고 해리와 도비의 만남",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 21900,
+      "price_jpy": null,
+      "note": "한국 정가 · 102피스",
+      "source_url": "https://www.lego.com/ko-kr/product/76479"
+    },
+    {
+      "title": "레고 핸드백과 액세서리 가게",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 110피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42711"
+    },
+    {
+      "title": "레고 행성간 우주왕복선",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 36900,
+      "price_jpy": null,
+      "note": "한국 정가 · 263피스",
+      "source_url": "https://www.lego.com/ko-kr/product/60539"
+    },
+    {
+      "title": "레고 호그와트 성에서의 첫 해",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 149900,
+      "price_jpy": null,
+      "note": "한국 정가 · 773피스",
+      "source_url": "https://www.lego.com/ko-kr/product/76483"
+    },
+    {
+      "title": "레고 호그와트 특급 열차와 9¾ 승강장",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Hogwarts Express & Platform 9¾ · 771피스",
+      "source_url": "https://www.lego.com/ko-kr/product/76487"
+    },
+    {
+      "title": "레고 훌라 스티치와 익스페리먼트 626",
+      "category": "lego",
+      "release_date": "2027-01-01",
+      "price_krw": 36900,
+      "price_jpy": null,
+      "note": "한국 정가 · 333피스",
+      "source_url": "https://www.lego.com/ko-kr/product/40993"
+    },
+    {
+      "title": "레고 새로운 희망 영화 포스터",
+      "category": "lego",
+      "release_date": "2027-01-04",
+      "price_krw": 419900,
+      "price_jpy": null,
+      "note": "한국 정가 · 3,209피스",
+      "source_url": null
+    },
+    {
+      "title": "레고 야생 난초",
+      "category": "lego",
+      "release_date": "2027-01-04",
+      "price_krw": 79900,
+      "price_jpy": null,
+      "note": "한국 정가 · 606피스",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 애니 「봇치 더 록!」 VOLUME 5",
+      "category": "gacha",
+      "release_date": "2027-01-08",
+      "price_krw": null,
+      "price_jpy": 890,
+      "note": "일본 정가 · 1회 ¥890",
+      "source_url": "https://1kuji.com/products/bocchitherock5"
+    },
+    {
+      "title": "이치방쿠지 쵸콧토 미니모니 ~즐거운 쿠지를 뽑는 거야!~",
+      "category": "gacha",
+      "release_date": "2027-01-08",
+      "price_krw": null,
+      "price_jpy": 550,
+      "note": "일본 정가 · 1회 ¥550",
+      "source_url": "https://1kuji.com/products/minimoni"
+    },
+    {
+      "title": "이치방쿠지 나츠메 우인장 ~따끈따끈 겨울 한때~",
+      "category": "gacha",
+      "release_date": "2027-01-09",
+      "price_krw": null,
+      "price_jpy": 760,
+      "note": "일본 정가 · 1회 ¥760",
+      "source_url": "https://1kuji.com/products/natsume49"
+    },
+    {
+      "title": "이치방쿠지 원피스 IMPACT LOG",
+      "category": "gacha",
+      "release_date": "2027-01-09",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 홀로라이브 ~Fairy tale Style~",
+      "category": "gacha",
+      "release_date": "2027-01-09",
+      "price_krw": null,
+      "price_jpy": 890,
+      "note": "일본 정가 · 1회 ¥890",
+      "source_url": "https://1kuji.com/products/hololive-fs"
+    },
+    {
+      "title": "13Z: 더 조디악 트라이얼즈",
+      "category": "game",
+      "release_date": "2027-01-14",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/2348250"
+    },
+    {
+      "title": "단간론파 2×2",
+      "category": "game",
+      "release_date": "2027-01-14",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/3751230"
+    },
+    {
+      "title": "무한대 (Ananta)",
+      "category": "game",
+      "release_date": "2027-01-15",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/4814120"
+    },
+    {
+      "title": "스트레인저 댄 헤븐",
+      "category": "game",
+      "release_date": "2027-01-15",
+      "price_krw": 79800,
+      "price_jpy": null,
+      "note": "한국 스팀 정가",
+      "source_url": "https://store.steampowered.com/app/4260840"
+    },
+    {
+      "title": "이치방쿠지 DEATH NOTE 2",
+      "category": "gacha",
+      "release_date": "2027-01-16",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/deathnote2"
+    },
+    {
+      "title": "이치방쿠지 기동전사 건담 SEED FREEDOM & FREEDOM ZERO",
+      "category": "gacha",
+      "release_date": "2027-01-16",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": "https://1kuji.com/products/gundam-seed"
+    },
+    {
+      "title": "팬저 드라군 II 쯔바이 리메이크",
+      "category": "game",
+      "release_date": "2027-01-21",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 울트라맨 시리즈 괴수초대전 vol.3",
+      "category": "gacha",
+      "release_date": "2027-01-22",
+      "price_krw": null,
+      "price_jpy": 900,
+      "note": "일본 정가 · 1회 ¥900",
+      "source_url": "https://1kuji.com/products/ultra24"
+    },
+    {
+      "title": "이치방쿠지 시구레 우이 ~Sweet Moments~",
+      "category": "gacha",
+      "release_date": "2027-01-23",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": "https://1kuji.com/products/shigureui2"
+    },
+    {
+      "title": "포르자 호라이즌 6",
+      "category": "game",
+      "release_date": "2027-01-26",
+      "price_krw": 79800,
+      "price_jpy": null,
+      "note": "한국 스팀 정가",
+      "source_url": "https://store.steampowered.com/app/2483190"
+    },
+    {
+      "title": "이치방쿠지 쵸콧토 사랑해라 마야카시 천사들",
+      "category": "gacha",
+      "release_date": "2027-01-27",
+      "price_krw": null,
+      "price_jpy": 550,
+      "note": "일본 정가 · 1회 ¥550",
+      "source_url": "https://1kuji.com/products/koidomo"
+    },
+    {
+      "title": "Fate/EXTRA Record",
+      "category": "game",
+      "release_date": "2027-01-28",
+      "price_krw": 79800,
+      "price_jpy": null,
+      "note": "한국 스팀 정가",
+      "source_url": "https://store.steampowered.com/app/2155070"
+    },
+    {
+      "title": "메트로이드 래버너스",
+      "category": "game",
+      "release_date": "2027-01-28",
+      "price_krw": 88000,
+      "price_jpy": null,
+      "note": "패키지 88,000원 · 다운로드 79,800원",
+      "source_url": null
+    },
+    {
+      "title": "언틸 던 2",
+      "category": "game",
+      "release_date": "2027-01-28",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "워해머 40,000: 다크 헤러시",
+      "category": "game",
+      "release_date": "2027-01-28",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/3710600"
+    },
+    {
+      "title": "위치브룩",
+      "category": "game",
+      "release_date": "2027-01-28",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/1846700"
+    },
+    {
+      "title": "지구방위군 6",
+      "category": "game",
+      "release_date": "2027-01-28",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "트로피코 7",
+      "category": "game",
+      "release_date": "2027-01-28",
+      "price_krw": 58410,
+      "price_jpy": null,
+      "note": "한국 스팀 정가",
+      "source_url": "https://store.steampowered.com/app/1853440"
+    },
+    {
+      "title": "이치방쿠지 승리의 여신: NIKKE CHAPTER9",
+      "category": "gacha",
+      "release_date": "2027-01-29",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/nikke9"
+    },
+    {
+      "title": "원피스 카드 EB-06 EAST BLUE",
+      "category": "card",
+      "release_date": "2027-01-30",
+      "price_krw": null,
+      "price_jpy": 240,
+      "note": "일본 정가 · 1팩 ¥240",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 도쿄 구울",
+      "category": "gacha",
+      "release_date": "2027-01-30",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": "https://1kuji.com/products/tokyoghoul8"
+    },
+    {
+      "title": "30MF 네크로스 메피스트",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 2750,
+      "note": "일본 정가 · ¥2,750",
+      "source_url": "https://bandai-hobby.net/item/01_7372/"
+    },
+    {
+      "title": "30MM ARMORED CORE VI 슈나이더 나흐트라이어/40E 듀얼네이처",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 5280,
+      "note": "일본 정가 · ¥5,280",
+      "source_url": "https://bandai-hobby.net/item/01_7370/"
+    },
+    {
+      "title": "30MM 옵션 파츠 세트 ARMORED CORE VI WEAPON SET 09",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 1925,
+      "note": "일본 정가 · ¥1,925",
+      "source_url": "https://bandai-hobby.net/item/01_7371/"
+    },
+    {
+      "title": "HG 1/144 바우바룸",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": 36960,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥3,080",
+      "source_url": null
+    },
+    {
+      "title": "HG 1/144 인피니트 저스티스 건담 & 부스터 유닛(가칭)",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": 48840,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥4,070",
+      "source_url": null
+    },
+    {
+      "title": "HG 1/144 케리어스",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": 36960,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥3,080",
+      "source_url": null
+    },
+    {
+      "title": "RG 1/144 육전형 건담",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": 55440,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥4,620",
+      "source_url": null
+    },
+    {
+      "title": "S.H.Figuarts ONE PIECE×NBA 몽키 D. 루피 -보스턴 셀틱스 ver.-",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/item/15802/"
+    },
+    {
+      "title": "그레이트 지옹",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 35200,
+      "note": "일본 정가 · ¥35,200",
+      "source_url": "https://tamashiiweb.com/products/15939"
+    },
+    {
+      "title": "드래곤 시류 (신성의)",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 29700,
+      "note": "일본 정가 · ¥29,700",
+      "source_url": "https://tamashiiweb.com/products/16038"
+    },
+    {
+      "title": "미티어",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 88000,
+      "note": "일본 정가 · ¥88,000",
+      "source_url": "https://tamashiiweb.com/products/16006"
+    },
+    {
+      "title": "별을 부수는 라단",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 5940,
+      "note": "일본 정가 · ¥5,940",
+      "source_url": "https://tamashiiweb.com/products/15960"
+    },
+    {
+      "title": "브로리 -초-",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 8800,
+      "note": "일본 정가 · ¥8,800",
+      "source_url": "https://tamashiiweb.com/products/15977"
+    },
+    {
+      "title": "비밀전대 고레인저",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 33000,
+      "note": "일본 정가 · ¥33,000",
+      "source_url": "https://tamashiiweb.com/products/16022"
+    },
+    {
+      "title": "상지 -모험의 새벽-",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 7700,
+      "note": "일본 정가 · ¥7,700",
+      "source_url": "https://tamashiiweb.com/products/16031"
+    },
+    {
+      "title": "우솝 -모험의 새벽-",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 7700,
+      "note": "일본 정가 · ¥7,700",
+      "source_url": "https://tamashiiweb.com/products/16030"
+    },
+    {
+      "title": "우치하 오비토 -공허한 절망의 꿈-",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/16045"
+    },
+    {
+      "title": "케로로 중사 & 페코폰인 슈트 세트",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 7700,
+      "note": "일본 정가 · ¥7,700",
+      "source_url": "https://tamashiiweb.com/products/16079"
+    },
+    {
+      "title": "크로로",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/15963"
+    },
+    {
+      "title": "토니토니 쵸파 -드럼섬-",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 4400,
+      "note": "일본 정가 · ¥4,400",
+      "source_url": "https://tamashiiweb.com/products/15975"
+    },
+    {
+      "title": "하타케 카카시 -용명을 울리는 사륜안의 영웅-",
+      "category": "figure",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 8800,
+      "note": "일본 정가 · ¥8,800",
+      "source_url": "https://tamashiiweb.com/products/16046"
+    },
+    {
+      "title": "가샤폰 RIIZE 집어서 이어붙이는 마스코트 디럭스! LITTLE RIIZE ver.",
+      "category": "gacha",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 SKZOO 후디 스타일 피규어",
+      "category": "gacha",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 디즈니 스파클링크 스타즈",
+      "category": "gacha",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": "https://1kuji.com/products/disney_sparklink-stars"
+    },
+    {
+      "title": "이치방쿠지 쵸콧토 애니 「빵도둑」",
+      "category": "gacha",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 콜라보 컬렉션 meiji·모리나가·롯데",
+      "category": "gacha",
+      "release_date": "2027-02",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": "https://1kuji.com/products/chocolate"
+    },
+    {
+      "title": "레고 11522 퍼펙틀리 패스텔 플라워 부케",
+      "category": "lego",
+      "release_date": "2027-02-01",
+      "price_krw": 79900,
+      "price_jpy": null,
+      "note": "한국 정가 · 650피스",
+      "source_url": null
+    },
+    {
+      "title": "메트로 2039",
+      "category": "game",
+      "release_date": "2027-02-04",
+      "price_krw": 79000,
+      "price_jpy": null,
+      "note": "한국 스팀 정가",
+      "source_url": "https://store.steampowered.com/app/2590240"
+    },
+    {
+      "title": "오보로 무라마사 괴기담",
+      "category": "game",
+      "release_date": "2027-02-04",
+      "price_krw": null,
+      "price_jpy": 6578,
+      "note": "일본 정가 · 패키지(키카드)",
+      "source_url": null
+    },
+    {
+      "title": "히맨: 드래곤 펄 오브 디스트럭션",
+      "category": "game",
+      "release_date": "2027-02-04",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/3749580"
+    },
+    {
+      "title": "이치방쿠지 원피스 메모리 오브 히로인즈 -Royal Princess-",
+      "category": "gacha",
+      "release_date": "2027-02-05",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 극장판 마법소녀 마도카☆마기카 〈왈푸르기스의 회천〉",
+      "category": "gacha",
+      "release_date": "2027-02-06",
+      "price_krw": null,
+      "price_jpy": 870,
+      "note": "일본 정가 · 1회 ¥870",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 드래곤볼 DRAGON OMNIBUS ~신과 신의 싸움~",
+      "category": "gacha",
+      "release_date": "2027-02-06",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 시마네 스사노오 매직",
+      "category": "gacha",
+      "release_date": "2027-02-06",
+      "price_krw": null,
+      "price_jpy": 550,
+      "note": "일본 정가 · 1회 ¥550",
+      "source_url": "https://1kuji.com/products/susanoo-m"
+    },
+    {
+      "title": "스파이더: 에이전트 8",
+      "category": "game",
+      "release_date": "2027-02-11",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/4265830"
+    },
+    {
+      "title": "어스토니시아 스토리",
+      "category": "game",
+      "release_date": "2027-02-11",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/5097820"
+    },
+    {
+      "title": "툼 레이더: 레거시 오브 아틀란티스",
+      "category": "game",
+      "release_date": "2027-02-12",
+      "price_krw": null,
+      "price_jpy": 7500,
+      "note": "일본 정가 · 패키지(키카드)",
+      "source_url": null
+    },
+    {
+      "title": "실바니안 패밀리 모카네코 남매 -사이좋게 나들이 세트- (FS-67)",
+      "category": "figure",
+      "release_date": "2027-02-13",
+      "price_krw": null,
+      "price_jpy": 4070,
+      "note": "일본 정가 · ¥4,070",
+      "source_url": "https://www.sylvanianfamilies.com/ja-jp/catalog/item_detail.php?product_id=2777"
+    },
+    {
+      "title": "실바니안 패밀리 모카네코 패밀리 (FS-66)",
+      "category": "figure",
+      "release_date": "2027-02-13",
+      "price_krw": null,
+      "price_jpy": 4301,
+      "note": "일본 정가 · ¥4,301",
+      "source_url": "https://www.sylvanianfamilies.com/ja-jp/catalog/item_detail.php?product_id=2776"
+    },
+    {
+      "title": "이치방쿠지 mofusand ~냥코들의 동네 중화요리집에 어서 오세요~",
+      "category": "gacha",
+      "release_date": "2027-02-13",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 나의 히어로 아카데미아 -우나레 체육제-",
+      "category": "gacha",
+      "release_date": "2027-02-13",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 컬러풀 피치 School of Color",
+      "category": "gacha",
+      "release_date": "2027-02-13",
+      "price_krw": null,
+      "price_jpy": 750,
+      "note": "일본 정가 · 1회 ¥750",
+      "source_url": "https://1kuji.com/products/colorful-peach5"
+    },
+    {
+      "title": "이치방쿠지 케로로 중사☆ 케로로 소대 잔뜩입니다!",
+      "category": "gacha",
+      "release_date": "2027-02-13",
+      "price_krw": null,
+      "price_jpy": 750,
+      "note": "일본 정가 · 1회 ¥750",
+      "source_url": "https://1kuji.com/products/keroro3"
+    },
+    {
+      "title": "로맨싱 사가 3 데스티니스 유나이티드",
+      "category": "game",
+      "release_date": "2027-02-16",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "한국닌텐도 발매 확정 · Square Enix",
+      "source_url": "https://www.nintendo.com/kr/games/switch2/lineup"
+    },
+    {
+      "title": "유희왕 TAG FORCE GX",
+      "category": "game",
+      "release_date": "2027-02-16",
+      "price_krw": null,
+      "price_jpy": 4950,
+      "note": "일본 정가 · 패키지(키카드)",
+      "source_url": null
+    },
+    {
+      "title": "Fable (페이블)",
+      "category": "game",
+      "release_date": "2027-02-23",
+      "price_krw": 79800,
+      "price_jpy": null,
+      "note": "한국 스팀 정가",
+      "source_url": "https://store.steampowered.com/app/2769570"
+    },
+    {
+      "title": "파이널 판타지 XIV: 에버콜드",
+      "category": "game",
+      "release_date": "2027-02-23",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "이스 VIII",
+      "category": "game",
+      "release_date": "2027-02-25",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "젤다 무쌍 재앙의 묵시록 DX",
+      "category": "game",
+      "release_date": "2027-02-25",
+      "price_krw": null,
+      "price_jpy": 8164,
+      "note": "일본 정가 · 패키지(키카드)",
+      "source_url": null
+    },
+    {
+      "title": "카리아의 아틀리에 ~밤의 왕국과 추억의 이정표~",
+      "category": "game",
+      "release_date": "2027-02-25",
+      "price_krw": null,
+      "price_jpy": 8800,
+      "note": "일본 정가 · 패키지(키카드)",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 건담 G·W·X 30th Anniversary",
+      "category": "gacha",
+      "release_date": "2027-02-26",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 리락쿠마 ~오늘도 느긋하게~",
+      "category": "gacha",
+      "release_date": "2027-02-26",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "원피스 카드 부스터팩 「응답하라, 세계」【OP-19】",
+      "category": "card",
+      "release_date": "2027-02-27",
+      "price_krw": null,
+      "price_jpy": 240,
+      "note": "일본 정가 · 1팩 ¥240",
+      "source_url": "https://www.onepiece-cardgame.com/products/op19.html"
+    },
+    {
+      "title": "이치방쿠지 나루토 질풍전 사스케 vs 이타치편",
+      "category": "gacha",
+      "release_date": "2027-02-27",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 카와이소우니! ~welcome to KAWAISOUNI! HOTEL~",
+      "category": "gacha",
+      "release_date": "2027-02-27",
+      "price_krw": null,
+      "price_jpy": 750,
+      "note": "일본 정가 · 1회 ¥750",
+      "source_url": "https://1kuji.com/products/kawaisouni2"
+    },
+    {
+      "title": "이치방쿠지 하이큐!! ASSEMBLE COLLECTION ~미야기현 대표 결정전편~",
+      "category": "gacha",
+      "release_date": "2027-02-27",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "30MF 몬스터헌터 와일즈 리오레우스 장비 -레우스 시리즈-",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 4950,
+      "note": "일본 정가 · ¥4,950",
+      "source_url": "https://bandai-hobby.net/item/01_7389/"
+    },
+    {
+      "title": "30MF 몬스터헌터 와일즈 아르슈벨트 장비 -슈발카 시리즈-",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 4950,
+      "note": "일본 정가 · ¥4,950",
+      "source_url": "https://bandai-hobby.net/item/01_7388/"
+    },
+    {
+      "title": "30MM 1/144 eEXM-40 이그라이트(고기동형)",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 2090,
+      "note": "일본 정가 · ¥2,090",
+      "source_url": "https://bandai-hobby.net/item/01_7386/"
+    },
+    {
+      "title": "30MS 아오자키 아오코",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 5060,
+      "note": "일본 정가 · ¥5,060",
+      "source_url": "https://bandai-hobby.net/item/01_7391/"
+    },
+    {
+      "title": "30MS 토오사카 린",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 4620,
+      "note": "일본 정가 · ¥4,620",
+      "source_url": "https://bandai-hobby.net/item/01_7333/"
+    },
+    {
+      "title": "HG 1/144 햄머햄머",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": 52800,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥4,400",
+      "source_url": null
+    },
+    {
+      "title": "MGEX 1/100 마이티 스트라이크 프리덤 건담",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": 316800,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥26,400",
+      "source_url": null
+    },
+    {
+      "title": "MGSD 더블오라이저",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": 72600,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥6,050",
+      "source_url": null
+    },
+    {
+      "title": "게토 스구루 -주술고전-",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 9350,
+      "note": "일본 정가 · ¥9,350",
+      "source_url": "https://tamashiiweb.com/products/15980"
+    },
+    {
+      "title": "고죠 사토루 -주술고전-",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 9350,
+      "note": "일본 정가 · ¥9,350",
+      "source_url": "https://tamashiiweb.com/products/15979"
+    },
+    {
+      "title": "백수왕 고라이온",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 14850,
+      "note": "일본 정가 · ¥14,850",
+      "source_url": "https://tamashiiweb.com/products/16023"
+    },
+    {
+      "title": "슈탈크",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/16041"
+    },
+    {
+      "title": "페른",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 9350,
+      "note": "일본 정가 · ¥9,350",
+      "source_url": "https://tamashiiweb.com/products/16044"
+    },
+    {
+      "title": "포켓몬 플라모 컬렉션 64 셀렉트 시리즈 메가카이리유",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 3080,
+      "note": "일본 정가 · ¥3,080",
+      "source_url": "https://bandai-hobby.net/item/01_7396/"
+    },
+    {
+      "title": "포켓몬 플라모 컬렉션 퀵!! 30 하크류",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 858,
+      "note": "일본 정가 · ¥858",
+      "source_url": "https://bandai-hobby.net/item/01_7395/"
+    },
+    {
+      "title": "프리렌",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 8800,
+      "note": "일본 정가 · ¥8,800",
+      "source_url": "https://tamashiiweb.com/products/16043"
+    },
+    {
+      "title": "후시구로 토우지",
+      "category": "figure",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/15978"
+    },
+    {
+      "title": "007 퍼스트 라이트",
+      "category": "game",
+      "release_date": "2027-03",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "레고 Aston Martin Aramco AMR26 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/aston-martin-aramco-amr26-f1-race-car-77271"
+    },
+    {
+      "title": "레고 Atlassian Williams FW48 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/atlassian-williams-fw48-f1-race-car-77272"
+    },
+    {
+      "title": "레고 Audi Revolut F1® Team R26 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/audi-revolut-r26-f1-race-car-77276"
+    },
+    {
+      "title": "레고 BMW M 1000 RR",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "BMW M 1000 RR Motorcycle · 675피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42250"
+    },
+    {
+      "title": "레고 BWT Alpine A526 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/bwt-alpine-a526-f1-race-car-77274"
+    },
+    {
+      "title": "레고 Cadillac MAC-26 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/cadillac-mac-26-f1-race-car-77277"
+    },
+    {
+      "title": "레고 Ferrari SF-26 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/ferrari-sf-26-f1-race-car-77267"
+    },
+    {
+      "title": "레고 McLaren Mastercard MCL40 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/mclaren-mastercard-mcl40-f1-race-car-77269"
+    },
+    {
+      "title": "레고 Mercedes-AMG PETRONAS W17 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/mercedes-amg-petronas-w17-f1-race-car-77270"
+    },
+    {
+      "title": "레고 Monster Jam™ Grave Digger™ 휠리",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 74900,
+      "price_jpy": null,
+      "note": "한국 정가 · 410피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42249"
+    },
+    {
+      "title": "레고 Oracle Red Bull Racing RB22 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/oracle-red-bull-racing-rb22-f1-race-car-77268"
+    },
+    {
+      "title": "레고 TGR Haas VF-26 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/tgr-haas-vf-26-f1-race-car-77275"
+    },
+    {
+      "title": "레고 Visa Cash App RB VCARB 03 F1® 레이스 카",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 43900,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": "https://www.lego.com/ko-kr/product/visa-cash-app-rb-vcarb-03-f1-race-car-77273"
+    },
+    {
+      "title": "레고 도깨비 데몬 로봇",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Oni Demon Mech · 1,326피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71887"
+    },
+    {
+      "title": "레고 주토피아의 주디와 닉",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "Zootopia Judy & Nick · 560피스",
+      "source_url": "https://www.lego.com/ko-kr/product/43332"
+    },
+    {
+      "title": "레고 파란색 헬리콥터",
+      "category": "lego",
+      "release_date": "2027-03-01",
+      "price_krw": 13900,
+      "price_jpy": null,
+      "note": "한국 정가 · 133피스",
+      "source_url": "https://www.lego.com/ko-kr/product/42245"
+    },
+    {
+      "title": "이치방쿠지 키라라이즈 -블루록-",
+      "category": "gacha",
+      "release_date": "2027-03-02",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "Wo Long 2: Wings of Ember",
+      "category": "game",
+      "release_date": "2027-03-04",
+      "price_krw": null,
+      "price_jpy": 9680,
+      "note": "일본 정가 · 패키지(키카드)",
+      "source_url": null
+    },
+    {
+      "title": "별의 커비 월드 비욘드",
+      "category": "game",
+      "release_date": "2027-03-04",
+      "price_krw": 89800,
+      "price_jpy": null,
+      "note": "한국 정가 89,800원",
+      "source_url": null
+    },
+    {
+      "title": "이터널 아니마",
+      "category": "game",
+      "release_date": "2027-03-04",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "한국닌텐도 발매 확정 · Marvelous Inc.",
+      "source_url": "https://www.nintendo.com/kr/games/switch2/lineup"
+    },
+    {
+      "title": "짱구는 못말려 나와 박사의 여름방학",
+      "category": "game",
+      "release_date": "2027-03-04",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "트라인 6: 투게더 인 타임",
+      "category": "game",
+      "release_date": "2027-03-04",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/2932260"
+    },
+    {
+      "title": "이치방쿠지 코비토즈칸 vol.2",
+      "category": "gacha",
+      "release_date": "2027-03-05",
+      "price_krw": null,
+      "price_jpy": 730,
+      "note": "일본 정가 · 1회 ¥730",
+      "source_url": "https://1kuji.com/products/kobitos2"
+    },
+    {
+      "title": "건담 로그 오비트",
+      "category": "game",
+      "release_date": "2027-03-05",
+      "price_krw": 69800,
+      "price_jpy": null,
+      "note": "한국 스팀 정가",
+      "source_url": "https://store.steampowered.com/app/1963680"
+    },
+    {
+      "title": "이치방쿠지 아이카츠! 시리즈 ~모두 빛나는 아이돌 활동!~",
+      "category": "gacha",
+      "release_date": "2027-03-06",
+      "price_krw": null,
+      "price_jpy": 750,
+      "note": "일본 정가 · 1회 ¥750",
+      "source_url": "https://1kuji.com/products/aikatsu9"
+    },
+    {
+      "title": "탈로스 원칙 3",
+      "category": "game",
+      "release_date": "2027-03-11",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/3703630"
+    },
+    {
+      "title": "이치방쿠지 HUNTER×HUNTER 환영여단 ①",
+      "category": "gacha",
+      "release_date": "2027-03-12",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 mojojojo ~Get Ready With Me~",
+      "category": "gacha",
+      "release_date": "2027-03-12",
+      "price_krw": null,
+      "price_jpy": 750,
+      "note": "일본 정가 · 1회 ¥750",
+      "source_url": "https://1kuji.com/products/mojojojo2"
+    },
+    {
+      "title": "이치방쿠지 원펀맨 -히어로 협회 vs 괴인 협회-",
+      "category": "gacha",
+      "release_date": "2027-03-12",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/onepunchman5"
+    },
+    {
+      "title": "신장의 야망 비상",
+      "category": "game",
+      "release_date": "2027-03-12",
+      "price_krw": null,
+      "price_jpy": 11880,
+      "note": "일본 정가 · 패키지(키카드)",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 CANDY TUNE ~이치방쿠지, 뽑아볼래?~",
+      "category": "gacha",
+      "release_date": "2027-03-13",
+      "price_krw": null,
+      "price_jpy": 700,
+      "note": "일본 정가 · 1회 ¥700",
+      "source_url": "https://1kuji.com/products/candytune"
+    },
+    {
+      "title": "이치방쿠지 드래곤볼 DRAGONBALL SNAP COLLECTION 3",
+      "category": "gacha",
+      "release_date": "2027-03-13",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": "https://1kuji.com/products/db_sc3"
+    },
+    {
+      "title": "이치방쿠지 스트리트 파이터 6 vol.2",
+      "category": "gacha",
+      "release_date": "2027-03-13",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 우마무스메 프리티더비 15탄",
+      "category": "gacha",
+      "release_date": "2027-03-16",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "The Duskbloods",
+      "category": "game",
+      "release_date": "2027-03-18",
+      "price_krw": 88000,
+      "price_jpy": null,
+      "note": "한국닌텐도 발매 확정 · FromSoftware · 한국 정가 88,000원",
+      "source_url": "https://www.nintendo.com/kr/news/article/6L6BVZoGnNnkLh4X6gOX0K"
+    },
+    {
+      "title": "약사의 혼잣말: 거짓 황형",
+      "category": "game",
+      "release_date": "2027-03-18",
+      "price_krw": 69800,
+      "price_jpy": null,
+      "note": "한국 스팀 정가",
+      "source_url": "https://store.steampowered.com/app/4905780"
+    },
+    {
+      "title": "이치방쿠지 도카이온에어 4회째",
+      "category": "gacha",
+      "release_date": "2027-03-20",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/tokai_onair4"
+    },
+    {
+      "title": "이치방쿠지 디즈니 트위스티드 원더랜드 더 애니메이션",
+      "category": "gacha",
+      "release_date": "2027-03-20",
+      "price_krw": null,
+      "price_jpy": 781,
+      "note": "일본 정가 · 1회 ¥781",
+      "source_url": "https://1kuji.com/products/disney_tw9"
+    },
+    {
+      "title": "이치방쿠지 디지몬 시리즈 -Matrix Evolution-",
+      "category": "gacha",
+      "release_date": "2027-03-24",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 미정",
+      "source_url": null
+    },
+    {
+      "title": "Super Battle Golf",
+      "category": "game",
+      "release_date": "2027-03-25",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "한국닌텐도 발매 확정 · Oro Interactive",
+      "source_url": "https://www.nintendo.com/kr/games/switch2/lineup"
+    },
+    {
+      "title": "걸즈 앤 판처: 올스타 탱크 카니발",
+      "category": "game",
+      "release_date": "2027-03-25",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "30MF 듀로 와이번 오리진",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 2750,
+      "note": "일본 정가 · ¥2,750",
+      "source_url": "https://bandai-hobby.net/item/01_7472/"
+    },
+    {
+      "title": "30MM 1/144 bEXM-40 노바르브(고기동형)",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 2090,
+      "note": "일본 정가 · ¥2,090",
+      "source_url": "https://bandai-hobby.net/item/01_7471/"
+    },
+    {
+      "title": "30MM 1/144 bEXM-C33S 볼파노바 커스텀(고기동형)",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 2310,
+      "note": "일본 정가 · ¥2,310",
+      "source_url": "https://bandai-hobby.net/item/01_7470/"
+    },
+    {
+      "title": "30MS SIS-R00 리페리라[컬러B]",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 3300,
+      "note": "일본 정가 · ¥3,300",
+      "source_url": "https://bandai-hobby.net/item/01_7474/"
+    },
+    {
+      "title": "HG 1/144 건담 ZERO",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 ¥2,750 · 2027년 4월",
+      "source_url": null
+    },
+    {
+      "title": "HG 1/144 구프 이그나이티드 커스텀",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 정가 ¥3,190 · 2027년 4월",
+      "source_url": null
+    },
+    {
+      "title": "다스 베이더 (뉴 호프) 무비 포스터 컬러",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/16141"
+    },
+    {
+      "title": "엔데버",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 13200,
+      "note": "일본 정가 · ¥13,200",
+      "source_url": "https://tamashiiweb.com/products/16086"
+    },
+    {
+      "title": "우즈이 텐겐",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 12100,
+      "note": "일본 정가 · ¥12,100",
+      "source_url": "https://tamashiiweb.com/products/16085"
+    },
+    {
+      "title": "카마도 네즈코",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 8250,
+      "note": "일본 정가 · ¥8,250",
+      "source_url": "https://tamashiiweb.com/products/16159"
+    },
+    {
+      "title": "카이저 기드라",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 39600,
+      "note": "일본 정가 · ¥39,600",
+      "source_url": "https://tamashiiweb.com/products/16206"
+    },
+    {
+      "title": "포켓몬 플라모 컬렉션 퀵!! 31 모부기",
+      "category": "figure",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 858,
+      "note": "일본 정가 · ¥858",
+      "source_url": "https://bandai-hobby.net/item/01_7476/"
+    },
+    {
+      "title": "가샤폰 NCT WISH Twinkle 고무",
+      "category": "gacha",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 ONE PIECE -엘바프 편- GIANT BOOST!!!",
+      "category": "gacha",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": "https://1kuji.com/products/onep108"
+    },
+    {
+      "title": "이치방쿠지 유유백서 마계통일 토너먼트 편",
+      "category": "gacha",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/yuhaku5"
+    },
+    {
+      "title": "이치방쿠지 치이카와 ~모두 놀이공원~",
+      "category": "gacha",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 795,
+      "note": "일본 정가 · 1회 ¥795",
+      "source_url": "https://1kuji.com/products/chiikawa5"
+    },
+    {
+      "title": "이치방쿠지 클로드 모네",
+      "category": "gacha",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": "https://1kuji.com/products/Claude-Monet"
+    },
+    {
+      "title": "로즈 오브 더 폴른 2",
+      "category": "game",
+      "release_date": "2027-04",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/4767480"
+    },
+    {
+      "title": "이치방쿠지 근육맨 최강의 콤비 편",
+      "category": "gacha",
+      "release_date": "2027-04-01",
+      "price_krw": null,
+      "price_jpy": 900,
+      "note": "일본 정가 · 1회 ¥900",
+      "source_url": "https://1kuji.com/products/kinniku4"
+    },
+    {
+      "title": "레고 F1® 레이스 카 시리즈 2",
+      "category": "lego",
+      "release_date": "2027-04-01",
+      "price_krw": 5900,
+      "price_jpy": null,
+      "note": "한국 정가 · 36피스",
+      "source_url": "https://www.lego.com/ko-kr/product/71055"
+    },
+    {
+      "title": "이치방쿠지 THE ONE PIECE -ROMANCE DAWN-",
+      "category": "gacha",
+      "release_date": "2027-04-02",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/onep_o13"
+    },
+    {
+      "title": "이로전 (Erosion)",
+      "category": "game",
+      "release_date": "2027-04-02",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/3211720"
+    },
+    {
+      "title": "이치방쿠지 도검난무 ONLINE ~경장 컬렉션~",
+      "category": "gacha",
+      "release_date": "2027-04-03",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/touken2"
+    },
+    {
+      "title": "이치방쿠지 세인트 세이야 40th ANNIVERSARY",
+      "category": "gacha",
+      "release_date": "2027-04-03",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/saintseiya3"
+    },
+    {
+      "title": "엑소더스",
+      "category": "game",
+      "release_date": "2027-04-07",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "FINAL FANTASY VII REVELATION",
+      "category": "game",
+      "release_date": "2027-04-08",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 4/8 발매 · 가격 미정",
+      "source_url": null
+    },
+    {
+      "title": "이치방코프레 Lil ala mode ~Black Ribbon Collection~",
+      "category": "gacha",
+      "release_date": "2027-04-10",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/lilalamode2"
+    },
+    {
+      "title": "이치방쿠지 FRUITS ZIPPER ~ちょめでた♡5th ANNIVERSARY~",
+      "category": "gacha",
+      "release_date": "2027-04-10",
+      "price_krw": null,
+      "price_jpy": 750,
+      "note": "일본 정가 · 1회 ¥750",
+      "source_url": "https://1kuji.com/products/fruitszipper2"
+    },
+    {
+      "title": "이치방쿠지 햄스터 하무타로 모두 함께 수다 타임",
+      "category": "gacha",
+      "release_date": "2027-04-10",
+      "price_krw": null,
+      "price_jpy": 700,
+      "note": "일본 정가 · 1회 ¥700",
+      "source_url": "https://1kuji.com/products/hamutaro4"
+    },
+    {
+      "title": "루피아 I&II: 더 시니스트럴 사가",
+      "category": "game",
+      "release_date": "2027-04-22",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "멜티 블러드: 트와이루미나",
+      "category": "game",
+      "release_date": "2027-04-22",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/4113000"
+    },
+    {
+      "title": "원피스 카드 프리미엄 엑스트라 부스터 「꿈의 한 장」【PEB-01】",
+      "category": "card",
+      "release_date": "2027-04-24",
+      "price_krw": null,
+      "price_jpy": 440,
+      "note": "일본 정가 · 1팩 ¥440",
+      "source_url": "https://www.onepiece-cardgame.com/products/peb01.html"
+    },
+    {
+      "title": "이치방쿠지 초 카구야 히메!",
+      "category": "gacha",
+      "release_date": "2027-04-24",
+      "price_krw": null,
+      "price_jpy": 870,
+      "note": "일본 정가 · 1회 ¥870",
+      "source_url": "https://1kuji.com/products/cho-kaguyahime2"
+    },
+    {
+      "title": "이치방쿠지 프리큐어 ~Dazzling Hearts~",
+      "category": "gacha",
+      "release_date": "2027-04-24",
+      "price_krw": null,
+      "price_jpy": 730,
+      "note": "일본 정가 · 1회 ¥730",
+      "source_url": "https://1kuji.com/products/precure6"
+    },
+    {
+      "title": "마리아치 레전즈",
+      "category": "game",
+      "release_date": "2027-04-27",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/2376260"
+    },
+    {
+      "title": "30MF 엘리먼트 콜러",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 2420,
+      "note": "일본 정가 · ¥2,420",
+      "source_url": "https://bandai-hobby.net/item/01_7493/"
+    },
+    {
+      "title": "30MF 철화의 마랑",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 2530,
+      "note": "일본 정가 · ¥2,530",
+      "source_url": "https://bandai-hobby.net/item/01_7509/"
+    },
+    {
+      "title": "30MM 1/144 EXM-Σ4 바스키로트(이미테이션)",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 1870,
+      "note": "일본 정가 · ¥1,870",
+      "source_url": "https://bandai-hobby.net/item/01_7491/"
+    },
+    {
+      "title": "30MS SIS-Sc84w 데네비네=바르치(알레그로 폼)",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 3850,
+      "note": "일본 정가 · ¥3,850",
+      "source_url": "https://bandai-hobby.net/item/01_7494/"
+    },
+    {
+      "title": "30MS 옵션 파츠 세트 30(기가ント 유닛 α)",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 2200,
+      "note": "일본 정가 · ¥2,200",
+      "source_url": "https://bandai-hobby.net/item/01_7496/"
+    },
+    {
+      "title": "HG 1/100 VF-1J 발키리(이치죠 히카루 기)",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 4950,
+      "note": "일본 정가 · ¥4,950",
+      "source_url": "https://bandai-hobby.net/item/01_7488/"
+    },
+    {
+      "title": "HG 1/100 VF-1J 발키리(이치죠 히카루 기) 디럭스 세트",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 7700,
+      "note": "일본 정가 · ¥7,700",
+      "source_url": "https://bandai-hobby.net/item/01_7490/"
+    },
+    {
+      "title": "HG 그룬가스트",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 8250,
+      "note": "일본 정가 · ¥8,250",
+      "source_url": "https://bandai-hobby.net/item/01_7483/"
+    },
+    {
+      "title": "나나미 켄토",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/16040"
+    },
+    {
+      "title": "나미 -신세계-",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 7700,
+      "note": "일본 정가 · ¥7,700",
+      "source_url": "https://tamashiiweb.com/products/16145"
+    },
+    {
+      "title": "렌고쿠 쿄주로",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 9350,
+      "note": "일본 정가 · ¥9,350",
+      "source_url": "https://tamashiiweb.com/products/16160"
+    },
+    {
+      "title": "베놈 (게임버스)",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 13200,
+      "note": "일본 정가 · ¥13,200",
+      "source_url": "https://tamashiiweb.com/products/16076"
+    },
+    {
+      "title": "스파이더 그웬",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 8800,
+      "note": "일본 정가 · ¥8,800",
+      "source_url": "https://tamashiiweb.com/products/16090"
+    },
+    {
+      "title": "스파이더맨 (마일스 모랄레스)",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 8800,
+      "note": "일본 정가 · ¥8,800",
+      "source_url": "https://tamashiiweb.com/products/16091"
+    },
+    {
+      "title": "아카자",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/16161"
+    },
+    {
+      "title": "커비 & 드래곤",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 19800,
+      "note": "일본 정가 · ¥19,800",
+      "source_url": "https://tamashiiweb.com/products/16186"
+    },
+    {
+      "title": "토키토 무이치로",
+      "category": "figure",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/16147"
+    },
+    {
+      "title": "이치방쿠지 나의 히어로 아카데미아 -빌런과의 조우-",
+      "category": "gacha",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": "https://1kuji.com/products/myhero50"
+    },
+    {
+      "title": "이치방쿠지 드래곤볼 DRAGON OMNIBUS ~결전의 땅으로~",
+      "category": "gacha",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": "https://1kuji.com/products/db_do2"
+    },
+    {
+      "title": "혼티드 포우즈",
+      "category": "game",
+      "release_date": "2027-05",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/2861080"
+    },
+    {
+      "title": "이치방쿠지 죠죠의 기묘한 모험 황금의 바람 -STAND RUSH!-",
+      "category": "gacha",
+      "release_date": "2027-05-01",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/jojo_27"
+    },
+    {
+      "title": "사신 공주와 이서관의 괴물",
+      "category": "game",
+      "release_date": "2027-05-13",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/5135170"
+    },
+    {
+      "title": "어둠의 실력자가 되고 싶어서! 팬텀 에코즈",
+      "category": "game",
+      "release_date": "2027-05-13",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": "https://store.steampowered.com/app/4900380"
+    },
+    {
+      "title": "이치방쿠지 다마고치 (가칭)",
+      "category": "gacha",
+      "release_date": "2027-05-15",
+      "price_krw": null,
+      "price_jpy": 781,
+      "note": "일본 정가 · 1회 ¥781",
+      "source_url": "https://1kuji.com/products/tamagotchi7"
+    },
+    {
+      "title": "이치방쿠지 짱구는 못말려 카스카베의 친구 대집합이야!",
+      "category": "gacha",
+      "release_date": "2027-05-15",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": "https://1kuji.com/products/shinchan14"
+    },
+    {
+      "title": "갓 오브 워: 라우페이",
+      "category": "game",
+      "release_date": "2027-05-20",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "",
+      "source_url": null
+    },
+    {
+      "title": "페르소나 4 리바이벌",
+      "category": "game",
+      "release_date": "2027-05-20",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "일본 5/20 발매(Switch 2) · PS5·Xbox·PC는 2/18",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 BORUTO -볼트- NARUTO NEXT GENERATIONS",
+      "category": "gacha",
+      "release_date": "2027-05-22",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/boruto4"
+    },
+    {
+      "title": "이치방쿠지 진격의 거인 ~습격~",
+      "category": "gacha",
+      "release_date": "2027-05-31",
+      "price_krw": null,
+      "price_jpy": 890,
+      "note": "일본 정가 · 1회 ¥890",
+      "source_url": "https://1kuji.com/products/shingeki17"
+    },
+    {
+      "title": "30MF 클래스업 아머(엘리먼트 서머너)",
+      "category": "figure",
+      "release_date": "2027-06",
+      "price_krw": null,
+      "price_jpy": 1320,
+      "note": "일본 정가 · ¥1,320",
+      "source_url": "https://bandai-hobby.net/item/01_7507/"
+    },
+    {
+      "title": "30MM 1/144 eEXM-30 에스포짓 δ(엘리트 커스텀)",
+      "category": "figure",
+      "release_date": "2027-06",
+      "price_krw": null,
+      "price_jpy": 2420,
+      "note": "일본 정가 · ¥2,420",
+      "source_url": "https://bandai-hobby.net/item/01_7504/"
+    },
+    {
+      "title": "30MM ARMORED CORE VI 발람 인더스트리 BD-012 멜랜더 C3 헤드브링거",
+      "category": "figure",
+      "release_date": "2027-06",
+      "price_krw": null,
+      "price_jpy": 4950,
+      "note": "일본 정가 · ¥4,950",
+      "source_url": "https://bandai-hobby.net/item/01_7506/"
+    },
+    {
+      "title": "30MS 이카루가 루카",
+      "category": "figure",
+      "release_date": "2027-06",
+      "price_krw": null,
+      "price_jpy": 4180,
+      "note": "일본 정가 · ¥4,180",
+      "source_url": "https://bandai-hobby.net/item/01_7510/"
+    },
+    {
+      "title": "GUNDAM ASSEMBLE 지형팩 01 [TE01] 암석 지대",
+      "category": "figure",
+      "release_date": "2027-06",
+      "price_krw": null,
+      "price_jpy": 6600,
+      "note": "일본 정가 · ¥6,600",
+      "source_url": "https://bandai-hobby.net/item/01_7528/"
+    },
+    {
+      "title": "GUNDAM ASSEMBLE 확장팩 10 [EX10] 기동전사 Z건담",
+      "category": "figure",
+      "release_date": "2027-06",
+      "price_krw": null,
+      "price_jpy": 4400,
+      "note": "일본 정가 · ¥4,400",
+      "source_url": "https://bandai-hobby.net/item/01_7526/"
+    },
+    {
+      "title": "포켓몬 플라모 컬렉션 65 셀렉트 시리즈 펄기아",
+      "category": "figure",
+      "release_date": "2027-06",
+      "price_krw": null,
+      "price_jpy": 2970,
+      "note": "일본 정가 · ¥2,970",
+      "source_url": "https://bandai-hobby.net/item/01_7513/"
+    },
+    {
+      "title": "이치방쿠지 에반게리온 신극장판: Q",
+      "category": "gacha",
+      "release_date": "2027-06",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": "https://1kuji.com/products/eva21"
+    }
+  ]
+}

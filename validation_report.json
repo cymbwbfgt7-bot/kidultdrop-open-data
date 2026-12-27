@@ -1,0 +1,582 @@
+{
+  "generated_at": "2026-12-27",
+  "dataset": "KIDULT DROP Open Data (github-open-data-2026-12-27)",
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "checks_passed": 112,
+    "checks_total": 112
+  },
+  "stats": {
+    "spots": 1030,
+    "regions": 17,
+    "zones": 125,
+    "releases_2027": 382,
+    "releases_2026_12": 115,
+    "releases_total": 497
+  },
+  "errors": [],
+  "warnings": [],
+  "checks": [
+    {
+      "id": "files.required",
+      "ok": true,
+      "detail": "필수 데이터 파일 누락"
+    },
+    {
+      "id": "files.no_bom",
+      "ok": true,
+      "detail": "UTF-8 BOM 포함 파일 존재"
+    },
+    {
+      "id": "spots.csv_header",
+      "ok": true,
+      "detail": "CSV 헤더: 기대값과 일치"
+    },
+    {
+      "id": "spots.json_shape",
+      "ok": true,
+      "detail": "JSON 최상위 키: ['meta', 'spots']"
+    },
+    {
+      "id": "spots.meta.count",
+      "ok": true,
+      "detail": "meta.count=1030 json=1030 csv=1030"
+    },
+    {
+      "id": "spots.expected_count",
+      "ok": true,
+      "detail": "스냅샷 기대 1030건 / 실제 1030건"
+    },
+    {
+      "id": "spots.meta.license_url",
+      "ok": true,
+      "detail": "meta.license_url 누락"
+    },
+    {
+      "id": "spots.meta.attribution",
+      "ok": true,
+      "detail": "meta.attribution 누락"
+    },
+    {
+      "id": "spots.meta.version",
+      "ok": true,
+      "detail": "meta.version 누락"
+    },
+    {
+      "id": "spots.meta.date_published",
+      "ok": true,
+      "detail": "meta.date_published 누락"
+    },
+    {
+      "id": "spots.meta.license",
+      "ok": true,
+      "detail": "license='CC BY 4.0'"
+    },
+    {
+      "id": "spots.meta.website",
+      "ok": true,
+      "detail": "website='https://kidultdrop.com/'"
+    },
+    {
+      "id": "spots.meta.source_page",
+      "ok": true,
+      "detail": "source_page='https://kidultdrop.com/spot/'"
+    },
+    {
+      "id": "spots.json_keys",
+      "ok": true,
+      "detail": "JSON 스팟 객체 키가 스키마와 다름"
+    },
+    {
+      "id": "spots.no_pii_fields",
+      "ok": true,
+      "detail": "개인정보성 컬럼 존재: set()"
+    },
+    {
+      "id": "spots.csv_json_equal",
+      "ok": true,
+      "detail": "CSV↔JSON 불일치 0건"
+    },
+    {
+      "id": "spots.category",
+      "ok": true,
+      "detail": "잘못된 카테고리 0건 []"
+    },
+    {
+      "id": "spots.region",
+      "ok": true,
+      "detail": "잘못된 지역 0건 []"
+    },
+    {
+      "id": "spots.coordinates",
+      "ok": true,
+      "detail": "위경도 범위 벗어남 0건 []"
+    },
+    {
+      "id": "spots.required_text",
+      "ok": true,
+      "detail": "이름·상권·주소 누락 0건 []"
+    },
+    {
+      "id": "spots.hours_type",
+      "ok": true,
+      "detail": "hours 타입 오류 0건"
+    },
+    {
+      "id": "spots.map_url",
+      "ok": true,
+      "detail": "지도 링크 오류 0건 []"
+    },
+    {
+      "id": "spots.meta.region_count",
+      "ok": true,
+      "detail": "meta.region_count=17 실제=17"
+    },
+    {
+      "id": "spots.meta.zone_count",
+      "ok": true,
+      "detail": "meta.zone_count=125 실제=125"
+    },
+    {
+      "id": "spots.meta.category_counts",
+      "ok": true,
+      "detail": "meta.category_counts 불일치: {'figure': 509, 'gacha': 223, 'kuji': 106, 'lego': 76, 'card': 123, 'game': 52, 'tech': 18} vs {'lego': 76, 'kuji': 106, 'figure': 509, 'card': 123, 'gacha': 223, 'game': 52, 'tech': 18}"
+    },
+    {
+      "id": "spots.duplicate_rows",
+      "ok": true,
+      "detail": "전체 행 중복 0건"
+    },
+    {
+      "id": "spots.duplicate_key",
+      "ok": true,
+      "detail": "(매장명, 주소) 중복 0건 []"
+    },
+    {
+      "id": "spots.duplicate_coord",
+      "ok": true,
+      "detail": "(매장명, 좌표) 중복 0건 []"
+    },
+    {
+      "id": "releases-2027.csv_header",
+      "ok": true,
+      "detail": "CSV 헤더 불일치: OK"
+    },
+    {
+      "id": "releases-2027.json_shape",
+      "ok": true,
+      "detail": "JSON 최상위 키: ['meta', 'releases']"
+    },
+    {
+      "id": "releases-2027.meta.count",
+      "ok": true,
+      "detail": "meta.count=382 json=382 csv=382"
+    },
+    {
+      "id": "releases-2027.expected_count",
+      "ok": true,
+      "detail": "스냅샷 기대 382건 / 실제 382건"
+    },
+    {
+      "id": "releases-2027.meta.license_url",
+      "ok": true,
+      "detail": "meta.license_url 누락"
+    },
+    {
+      "id": "releases-2027.meta.attribution",
+      "ok": true,
+      "detail": "meta.attribution 누락"
+    },
+    {
+      "id": "releases-2027.meta.version",
+      "ok": true,
+      "detail": "meta.version 누락"
+    },
+    {
+      "id": "releases-2027.meta.date_published",
+      "ok": true,
+      "detail": "meta.date_published 누락"
+    },
+    {
+      "id": "releases-2027.meta.license",
+      "ok": true,
+      "detail": "license='CC BY 4.0'"
+    },
+    {
+      "id": "releases-2027.meta.website",
+      "ok": true,
+      "detail": "website='https://kidultdrop.com/'"
+    },
+    {
+      "id": "releases-2027.meta.source_page",
+      "ok": true,
+      "detail": "source_page='https://kidultdrop.com/cal/'"
+    },
+    {
+      "id": "releases-2027.json_keys",
+      "ok": true,
+      "detail": "JSON 릴리스 객체 키가 스키마와 다름"
+    },
+    {
+      "id": "releases-2027.csv_json_equal",
+      "ok": true,
+      "detail": "CSV↔JSON 불일치 0건"
+    },
+    {
+      "id": "releases-2027.release_date",
+      "ok": true,
+      "detail": "날짜 형식·범위 오류 0건 []"
+    },
+    {
+      "id": "releases-2027.category",
+      "ok": true,
+      "detail": "카테고리 오류 0건 []"
+    },
+    {
+      "id": "releases-2027.title",
+      "ok": true,
+      "detail": "제목 누락 0건"
+    },
+    {
+      "id": "releases-2027.price",
+      "ok": true,
+      "detail": "가격 값 오류 0건 []"
+    },
+    {
+      "id": "releases-2027.source_url",
+      "ok": true,
+      "detail": "공식 출처 URL 오류 0건 []"
+    },
+    {
+      "id": "releases-2027.meta.category_counts",
+      "ok": true,
+      "detail": "category_counts {'card': 3, 'figure': 102, 'gacha': 69, 'game': 52, 'lego': 156} vs {'card': 3, 'figure': 102, 'gacha': 69, 'game': 52, 'lego': 156}"
+    },
+    {
+      "id": "releases-2027.meta.date_precision",
+      "ok": true,
+      "detail": "date_precision {'day': 261, 'month': 121} vs day=261 month=121"
+    },
+    {
+      "id": "releases-2027.meta.date_range",
+      "ok": true,
+      "detail": "date_range 2027-01~2027-06 vs 2027-01~2027-06"
+    },
+    {
+      "id": "releases-2027.duplicate_rows",
+      "ok": true,
+      "detail": "전체 행 중복 0건"
+    },
+    {
+      "id": "releases-2027.duplicate_key",
+      "ok": true,
+      "detail": "(제목, 날짜, 카테고리) 중복 0건 []"
+    },
+    {
+      "id": "releases-2026-12.csv_header",
+      "ok": true,
+      "detail": "CSV 헤더 불일치: OK"
+    },
+    {
+      "id": "releases-2026-12.json_shape",
+      "ok": true,
+      "detail": "JSON 최상위 키: ['meta', 'releases']"
+    },
+    {
+      "id": "releases-2026-12.meta.count",
+      "ok": true,
+      "detail": "meta.count=115 json=115 csv=115"
+    },
+    {
+      "id": "releases-2026-12.expected_count",
+      "ok": true,
+      "detail": "스냅샷 기대 115건 / 실제 115건"
+    },
+    {
+      "id": "releases-2026-12.meta.license_url",
+      "ok": true,
+      "detail": "meta.license_url 누락"
+    },
+    {
+      "id": "releases-2026-12.meta.attribution",
+      "ok": true,
+      "detail": "meta.attribution 누락"
+    },
+    {
+      "id": "releases-2026-12.meta.version",
+      "ok": true,
+      "detail": "meta.version 누락"
+    },
+    {
+      "id": "releases-2026-12.meta.date_published",
+      "ok": true,
+      "detail": "meta.date_published 누락"
+    },
+    {
+      "id": "releases-2026-12.meta.license",
+      "ok": true,
+      "detail": "license='CC BY 4.0'"
+    },
+    {
+      "id": "releases-2026-12.meta.website",
+      "ok": true,
+      "detail": "website='https://kidultdrop.com/'"
+    },
+    {
+      "id": "releases-2026-12.meta.source_page",
+      "ok": true,
+      "detail": "source_page='https://kidultdrop.com/cal/'"
+    },
+    {
+      "id": "releases-2026-12.json_keys",
+      "ok": true,
+      "detail": "JSON 릴리스 객체 키가 스키마와 다름"
+    },
+    {
+      "id": "releases-2026-12.csv_json_equal",
+      "ok": true,
+      "detail": "CSV↔JSON 불일치 0건"
+    },
+    {
+      "id": "releases-2026-12.release_date",
+      "ok": true,
+      "detail": "날짜 형식·범위 오류 0건 []"
+    },
+    {
+      "id": "releases-2026-12.category",
+      "ok": true,
+      "detail": "카테고리 오류 0건 []"
+    },
+    {
+      "id": "releases-2026-12.title",
+      "ok": true,
+      "detail": "제목 누락 0건"
+    },
+    {
+      "id": "releases-2026-12.price",
+      "ok": true,
+      "detail": "가격 값 오류 0건 []"
+    },
+    {
+      "id": "releases-2026-12.source_url",
+      "ok": true,
+      "detail": "공식 출처 URL 오류 0건 []"
+    },
+    {
+      "id": "releases-2026-12.meta.category_counts",
+      "ok": true,
+      "detail": "category_counts {'card': 5, 'figure': 19, 'gacha': 88, 'game': 3} vs {'card': 5, 'figure': 19, 'gacha': 88, 'game': 3}"
+    },
+    {
+      "id": "releases-2026-12.meta.date_precision",
+      "ok": true,
+      "detail": "date_precision {'day': 41, 'month': 74} vs day=41 month=74"
+    },
+    {
+      "id": "releases-2026-12.meta.date_range",
+      "ok": true,
+      "detail": "date_range 2026-12~2026-12-26 vs 2026-12~2026-12-26"
+    },
+    {
+      "id": "releases-2026-12.duplicate_rows",
+      "ok": true,
+      "detail": "전체 행 중복 0건"
+    },
+    {
+      "id": "releases-2026-12.duplicate_key",
+      "ok": true,
+      "detail": "(제목, 날짜, 카테고리) 중복 0건 []"
+    },
+    {
+      "id": "releases.total_count",
+      "ok": true,
+      "detail": "2026-12(115) + 2027(382) != 497"
+    },
+    {
+      "id": "releases.cross_file_duplicates",
+      "ok": true,
+      "detail": "파일 간 중복 0건"
+    },
+    {
+      "id": "safety.forbidden_tokens",
+      "ok": true,
+      "detail": "제휴·추적 토큰 발견: {}"
+    },
+    {
+      "id": "safety.https_only",
+      "ok": true,
+      "detail": "http:// 링크 0건"
+    },
+    {
+      "id": "safety.pii_phone",
+      "ok": true,
+      "detail": "전화번호 패턴 0건"
+    },
+    {
+      "id": "safety.pii_email",
+      "ok": true,
+      "detail": "이메일 패턴 0건"
+    },
+    {
+      "id": "safety.pii_rrn",
+      "ok": true,
+      "detail": "주민번호 패턴 0건"
+    },
+    {
+      "id": "safety.pii_card",
+      "ok": true,
+      "detail": "카드번호 패턴 0건"
+    },
+    {
+      "id": "safety.url_hosts",
+      "ok": true,
+      "detail": "허용 밖 URL 호스트: {}"
+    },
+    {
+      "id": "docs.README.md",
+      "ok": true,
+      "detail": "README.md 없음/빈 파일"
+    },
+    {
+      "id": "docs.LICENSE",
+      "ok": true,
+      "detail": "LICENSE 없음/빈 파일"
+    },
+    {
+      "id": "docs.CITATION.cff",
+      "ok": true,
+      "detail": "CITATION.cff 없음/빈 파일"
+    },
+    {
+      "id": "docs.validate_dataset.py",
+      "ok": true,
+      "detail": "validate_dataset.py 없음/빈 파일"
+    },
+    {
+      "id": "docs.readme.site",
+      "ok": true,
+      "detail": "README에 'https://kidultdrop.com/' 없음"
+    },
+    {
+      "id": "docs.readme.spot",
+      "ok": true,
+      "detail": "README에 'https://kidultdrop.com/spot/' 없음"
+    },
+    {
+      "id": "docs.readme.cal",
+      "ok": true,
+      "detail": "README에 'https://kidultdrop.com/cal/' 없음"
+    },
+    {
+      "id": "docs.readme.zone",
+      "ok": true,
+      "detail": "README에 'https://kidultdrop.com/zone/' 없음"
+    },
+    {
+      "id": "docs.readme.license",
+      "ok": true,
+      "detail": "README에 'CC BY 4.0' 없음"
+    },
+    {
+      "id": "docs.readme.ics",
+      "ok": true,
+      "detail": "README에 '.ics' 없음"
+    },
+    {
+      "id": "docs.readme.citation",
+      "ok": true,
+      "detail": "README에 'CITATION.cff' 없음"
+    },
+    {
+      "id": "docs.readme.spots_file",
+      "ok": true,
+      "detail": "README에 'gacha-spots-kr.csv' 없음"
+    },
+    {
+      "id": "docs.readme.releases_file",
+      "ok": true,
+      "detail": "README에 'releases-2027.csv' 없음"
+    },
+    {
+      "id": "docs.readme.count_spots",
+      "ok": true,
+      "detail": "README에 '1,030' 없음"
+    },
+    {
+      "id": "docs.readme.count_2027",
+      "ok": true,
+      "detail": "README에 '382' 없음"
+    },
+    {
+      "id": "docs.readme.count_total",
+      "ok": true,
+      "detail": "README에 '497' 없음"
+    },
+    {
+      "id": "docs.readme.no_affiliate_tokens",
+      "ok": true,
+      "detail": "README에 금지 토큰: []"
+    },
+    {
+      "id": "docs.llms_txt",
+      "ok": true,
+      "detail": "llms.txt 누락 또는 필수 링크 누락"
+    },
+    {
+      "id": "docs.license_cc_by_4",
+      "ok": true,
+      "detail": "LICENSE에 CC BY 4.0 법문 없음"
+    },
+    {
+      "id": "docs.citation_cff_version",
+      "ok": true,
+      "detail": "cff-version='1.2.0'"
+    },
+    {
+      "id": "docs.citation_cff_required",
+      "ok": true,
+      "detail": "CITATION.cff 필수 키 누락"
+    },
+    {
+      "id": "docs.citation_cff_license",
+      "ok": true,
+      "detail": "license='CC-BY-4.0'"
+    },
+    {
+      "id": "docs.citation_cff_url",
+      "ok": true,
+      "detail": "url='https://kidultdrop.com/'"
+    },
+    {
+      "id": "source.spots_count",
+      "ok": true,
+      "detail": "원본 1030 vs 데이터셋 1030"
+    },
+    {
+      "id": "source.spots_key_match",
+      "ok": true,
+      "detail": "원본↔데이터셋 (매장명, 좌표) 불일치"
+    },
+    {
+      "id": "source.spots_fields_preserved",
+      "ok": true,
+      "detail": "주소/영업시간 불일치 0건"
+    },
+    {
+      "id": "source.calendar_total",
+      "ok": true,
+      "detail": "원본 캘린더 497 vs 내보냄 497"
+    },
+    {
+      "id": "source.calendar_key_match",
+      "ok": true,
+      "detail": "원본↔데이터셋 (제목, 날짜, 카테고리) 불일치"
+    },
+    {
+      "id": "source.calendar_src_match",
+      "ok": true,
+      "detail": "원본↔데이터셋 공식 출처 URL 불일치"
+    }
+  ]
+}

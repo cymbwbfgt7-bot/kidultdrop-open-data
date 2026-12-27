@@ -1,0 +1,1074 @@
+{
+  "meta": {
+    "name": "KIDULT DROP Open Data — December 2026 Releases (2026년 12월 발매 일정)",
+    "description": "홍대·성수 등 오프라인 매장이 아닌 '신제품 발매 일정' 데이터. 레고·피규어·건프라·가챠·쿠지·게임·TCG 카드의 발매일·정가·공식 출처를 담았다. 공식 출처 URL이 없는 항목은 source_url이 null이다.",
+    "publisher": "KIDULT DROP (키덜트드롭)",
+    "website": "https://kidultdrop.com/",
+    "source_page": "https://kidultdrop.com/cal/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "KIDULT DROP (키덜트드롭), https://kidultdrop.com/",
+    "version": "1.0.0",
+    "date_published": "2026-12-27",
+    "source_updated": "2026-12-27",
+    "count": 115,
+    "first_release_date": "2026-12",
+    "last_release_date": "2026-12-26",
+    "category_counts": {
+      "card": 5,
+      "figure": 19,
+      "gacha": 88,
+      "game": 3
+    },
+    "date_precision": {
+      "day": 41,
+      "month": 74
+    },
+    "fields": {
+      "title": "제품·작품 제목 (한국어 원문)",
+      "category": "gacha | lego | figure | game | card",
+      "release_date": "발매일 (KST). YYYY-MM-DD = 확정일, YYYY-MM = 월 단위(일정 미정)",
+      "price_krw": "원화 정가 (정수, 원) · 없으면 null",
+      "price_jpy": "엔화 정가 (정수, 엔) · 없으면 null (가챠·쿠지는 1회 가격)",
+      "note": "정가 기준·피스 수·발매 정보 등 원문 메모",
+      "source_url": "제조사·공식몰 출처 URL · 없으면 null (제휴 링크 아님)"
+    }
+  },
+  "releases": [
+    {
+      "title": "가샤폰 DEATH NOTE 모구모구 부대",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770068931000"
+    },
+    {
+      "title": "가샤폰 HG PROJECT R.E.D.",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 HG 헌터×헌터 Vol.2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582769968389000"
+    },
+    {
+      "title": "가샤폰 TV애니 「란마 1/2」 규우콧토",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 『페르소나』 시리즈 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 가정교사 히트맨 REBORN! Ringcolle! DX 뉴 본고레 링",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 귀멸의 칼날 마치보우케 극장판 무한성편 02",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770095050000"
+    },
+    {
+      "title": "가샤폰 기동전사 건담 MOBILE SUIT ENSEMBLE 16",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 기동전사 건담 MS 메커니컬 버스트 10 데스티니 건담",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770141047000"
+    },
+    {
+      "title": "가샤폰 기동전사 건담 ROBOT혼 미니어처 컬렉션 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770076615000"
+    },
+    {
+      "title": "가샤폰 나메코 재배 키트 미니어처 패키지 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 나의 히어로 아카데미아 규우콧토",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 냥코대전쟁 스윙 컬렉션 08",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770081558000"
+    },
+    {
+      "title": "가샤폰 논탄 컬러풀 멀티참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 닌자보이 란타로 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 다마고치 샤카샤카 테트라 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 다마고치 푸시참 컬렉션",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582769995200000"
+    },
+    {
+      "title": "가샤폰 도라에몽 표시 액세서리 vol.3",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 동물의 숲 클리어 러버 코스터 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 드래곤볼 집어서 이어붙이는 마스코트",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 디즈니 캐릭터 폭신 새근새근 스윙",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 디즈니 프린세스 컴팩트 미러",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 디지몬 도트 피규어 참 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 리틀 나이트메어 미니어처 패키지 컬렉션",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 마루코는 아홉살＆짱구는 못말려 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 마인크래프트 컬러풀 키보드 참 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 마치보우케 건담의 경우 5",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 명탐정 코난 표시 액세서리 4",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 모후샌드 봉제인형 클립 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 몬스터헌터 포획부대 5",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 미니모짱 금전주머니 컬렉션",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770094794000"
+    },
+    {
+      "title": "가샤폰 별의 커비 표시 액세서리 3 플로키 ver.",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770131529000"
+    },
+    {
+      "title": "가샤폰 블루록 마치보우케 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770027907000"
+    },
+    {
+      "title": "가샤폰 산리오 캐릭터즈 ~폭신폭신 스노우~ 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 산리오 캐릭터즈 드리미 도넛 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 산리오 캐릭터즈 에모카와 컬러풀 멀티참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770070811000"
+    },
+    {
+      "title": "가샤폰 산리오 캐릭터즈 폭신 루프 참 ~래빗~",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 생물대도감 사슴벌레 13",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770095630000"
+    },
+    {
+      "title": "가샤폰 슈퍼 마리오 표시 액세서리 ~요시 컬렉션~",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770157185000"
+    },
+    {
+      "title": "가샤폰 스타워즈 콜레캬라! 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 스폰지밥 라이트 마스코트",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 애니 『약사의 혼잣말』 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 어디서나 함께 도트 피규어 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 에스더 버니 젤리 데코 밴드",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 원피스 바다의 고소한 레스토랑 더블 아크릴 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 원피스 원피의 열매 第三해전",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 원피스 원피의 열매 第四해전",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 은혼 잠들게 하는 부대 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 죠죠의 기묘한 모험 JOJO구 캡슐히어로즈 05",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770071320000"
+    },
+    {
+      "title": "가샤폰 주술회전 잠들게 하는 부대",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770095500000"
+    },
+    {
+      "title": "가샤폰 주토피아 미니어처 패키지 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 짱구는 못말려 빙글빙글 얼굴 마스코트",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 600,
+      "note": "일본 정가 · 1회 ¥600",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 짱구는 못말려 장난감 스윙",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 짱구는 못말려 집어서 이어붙이는 마스코트 (헨더랜드 대모험)",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 짱구는 못말려 컬러풀 멀티참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 짱구는 못말려 키참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770068597000"
+    },
+    {
+      "title": "가샤폰 카드캡터 사쿠라×산리오 캐릭터즈 콜라보 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 캡캐라 빵도둑 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 케로로 중사☆ 꼬마 케로 푸니푸니 부대",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 코드기어스 반역의 를르슈 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 코지코지 폭신폭신 표시 액세서리",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 콩가샤본 「죠죠의 기묘한 모험」 제1부~제9부",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 콩가샤본 「킹덤」",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 톰과 제리 이불 뒤집어쓰기",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 포켓몬스터 꼬리 봐봐! 피규어 4",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770003680000"
+    },
+    {
+      "title": "가샤폰 포켓몬스터 배틀 컬렉션 라이트 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 포켓몬스터 조립가동! 메가라이츄 X·Y",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770054156000"
+    },
+    {
+      "title": "가샤폰 포켓몬스터 포케플라 블리스터 마스코트 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 표시 액세서리 미피 Winter",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 300,
+      "note": "일본 정가 · 1회 ¥300",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 피너츠 미니어처 패키지 참",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 하츠네 미쿠 올라탄다♪ 피규어",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582769981845000"
+    },
+    {
+      "title": "가샤폰 학원 아이돌마스터 잠들게 하는 부대",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": null
+    },
+    {
+      "title": "가샤폰 해리 포터 다이캐스트 더블참 컬렉션 2",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 500,
+      "note": "일본 정가 · 1회 ¥500",
+      "source_url": "https://gashapon.jp/products/detail.php?jan_code=4582770098594000"
+    },
+    {
+      "title": "가샤폰 해리 포터 표시 액세서리＋4",
+      "category": "gacha",
+      "release_date": "2026-12",
+      "price_krw": null,
+      "price_jpy": 400,
+      "note": "일본 정가 · 1회 ¥400",
+      "source_url": null
+    },
+    {
+      "title": "포켓몬 카드 30th CELEBRATION 프리미엄 덱 세트 에브이·블래키",
+      "category": "card",
+      "release_date": "2026-12-09",
+      "price_krw": 62000,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 쵸콧토 아이카츠! 앙코르 ~최고의 스테이지를 향해!~",
+      "category": "gacha",
+      "release_date": "2026-12-10",
+      "price_krw": null,
+      "price_jpy": 550,
+      "note": "일본 정가 · 1회 ¥550",
+      "source_url": "https://1kuji.com/products/aikatsu8"
+    },
+    {
+      "title": "닌자 베이스볼 리그맨 – 베이시스 로디드 (Ninja Baseball League Man - Bases Loaded)",
+      "category": "game",
+      "release_date": "2026-12-10",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "한국닌텐도 발매 확정 · H2 INTERACTIVE",
+      "source_url": "https://www.nintendo.com/kr/games/switch2/lineup"
+    },
+    {
+      "title": "레이튼 교수와 증기의 신세계",
+      "category": "game",
+      "release_date": "2026-12-10",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "한국닌텐도 발매 확정 · LEVEL5",
+      "source_url": "https://www.nintendo.com/kr/games/switch2/lineup"
+    },
+    {
+      "title": "진격의거인３",
+      "category": "game",
+      "release_date": "2026-12-10",
+      "price_krw": null,
+      "price_jpy": null,
+      "note": "한국닌텐도 발매 확정 · KOEI TECMO GAMES",
+      "source_url": "https://www.nintendo.com/kr/games/switch2/lineup"
+    },
+    {
+      "title": "포켓몬 카드 스페셜 덱 세트 MEGA 메가장크로다일·메가망나뇽·메가팬텀",
+      "category": "card",
+      "release_date": "2026-12-11",
+      "price_krw": 55000,
+      "price_jpy": null,
+      "note": "한국 정가",
+      "source_url": null
+    },
+    {
+      "title": "MG 1/100 건담 리버티 아스트레이 레드 프레임",
+      "category": "figure",
+      "release_date": "2026-12-12",
+      "price_krw": 99000,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥8,250",
+      "source_url": null
+    },
+    {
+      "title": "고죠 사토루",
+      "category": "figure",
+      "release_date": "2026-12-12",
+      "price_krw": null,
+      "price_jpy": 8250,
+      "note": "일본 정가 · ¥8,250",
+      "source_url": "https://tamashiiweb.com/products/15887"
+    },
+    {
+      "title": "료멘 스쿠나",
+      "category": "figure",
+      "release_date": "2026-12-12",
+      "price_krw": null,
+      "price_jpy": 8250,
+      "note": "일본 정가 · ¥8,250",
+      "source_url": "https://tamashiiweb.com/products/15888"
+    },
+    {
+      "title": "아카자 상현의 참",
+      "category": "figure",
+      "release_date": "2026-12-12",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/15881"
+    },
+    {
+      "title": "토미오카 기유 -물의 호흡-",
+      "category": "figure",
+      "release_date": "2026-12-12",
+      "price_krw": null,
+      "price_jpy": 9900,
+      "note": "일본 정가 · ¥9,900",
+      "source_url": "https://tamashiiweb.com/products/15882"
+    },
+    {
+      "title": "에니마이쿠지 치이카와",
+      "category": "gacha",
+      "release_date": "2026-12-12",
+      "price_krw": null,
+      "price_jpy": 950,
+      "note": "일본 정가 · 1회 ¥950.4",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 학원 아이돌마스터 Part7",
+      "category": "gacha",
+      "release_date": "2026-12-12",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/gkmas07"
+    },
+    {
+      "title": "이치방쿠지 황금의 가슈!!",
+      "category": "gacha",
+      "release_date": "2026-12-12",
+      "price_krw": null,
+      "price_jpy": 900,
+      "note": "일본 정가 · 1회 ¥900",
+      "source_url": "https://1kuji.com/products/konjiki-no-gash"
+    },
+    {
+      "title": "이치방쿠지 학생회에도 구멍은 있다!",
+      "category": "gacha",
+      "release_date": "2026-12-14",
+      "price_krw": null,
+      "price_jpy": 700,
+      "note": "일본 정가 · 1회 ¥700",
+      "source_url": "https://1kuji.com/products/seitokainoana"
+    },
+    {
+      "title": "이치방쿠지 5등분의 신부＊ ~beachside memories~",
+      "category": "gacha",
+      "release_date": "2026-12-16",
+      "price_krw": null,
+      "price_jpy": 3000,
+      "note": "일본 정가 · 1회 ¥3,000",
+      "source_url": "https://1kuji.com/products/5Hanayome22"
+    },
+    {
+      "title": "이치방쿠지 TV애니 「란마 1/2」 ~중화 컬렉션~",
+      "category": "gacha",
+      "release_date": "2026-12-18",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": "https://1kuji.com/products/ranma3"
+    },
+    {
+      "title": "이치방쿠지 서러브레드 제1R",
+      "category": "gacha",
+      "release_date": "2026-12-18",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/jra"
+    },
+    {
+      "title": "원피스 카드 스타트 덱 바로크 웍스【ST-38】",
+      "category": "card",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 1430,
+      "note": "일본 정가 · 1덱 ¥1,430",
+      "source_url": "https://www.onepiece-cardgame.com/products/st38.html"
+    },
+    {
+      "title": "원피스 카드 스타트 덱 사막의 왕녀와 해적들【ST-37】",
+      "category": "card",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 1430,
+      "note": "일본 정가 · 1덱 ¥1,430",
+      "source_url": "https://www.onepiece-cardgame.com/products/st37.html"
+    },
+    {
+      "title": "30MP 쿠사나기 모토코 (공각기동대)",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": 59400,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥4,950",
+      "source_url": null
+    },
+    {
+      "title": "HG 1/144 무라사메改 (초기생산형)",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": 35640,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥2,970",
+      "source_url": null
+    },
+    {
+      "title": "고질라 (2003)",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 12100,
+      "note": "일본 정가 · ¥12,100",
+      "source_url": "https://tamashiiweb.com/products/15901"
+    },
+    {
+      "title": "니코 로빈 -에니에스 로비-",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 9350,
+      "note": "일본 정가 · ¥9,350",
+      "source_url": "https://tamashiiweb.com/products/15906"
+    },
+    {
+      "title": "닥터 둠 (어벤져스: 둠스데이)",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 11000,
+      "note": "일본 정가 · ¥11,000",
+      "source_url": "https://tamashiiweb.com/products/15953"
+    },
+    {
+      "title": "울트라맨 테오",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 7150,
+      "note": "일본 정가 · ¥7,150",
+      "source_url": "https://tamashiiweb.com/products/15899"
+    },
+    {
+      "title": "쿠죠 죠린",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 11000,
+      "note": "일본 정가 · ¥11,000",
+      "source_url": "https://tamashiiweb.com/products/15783"
+    },
+    {
+      "title": "쿠죠 죠타로",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 11000,
+      "note": "일본 정가 · ¥11,000",
+      "source_url": "https://tamashiiweb.com/products/15895"
+    },
+    {
+      "title": "토르 (어벤져스: 둠스데이)",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 11000,
+      "note": "일본 정가 · ¥11,000",
+      "source_url": "https://tamashiiweb.com/products/15954"
+    },
+    {
+      "title": "페가수스 세이야 (초기 청동성의)",
+      "category": "figure",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 17600,
+      "note": "일본 정가 · ¥17,600",
+      "source_url": "https://tamashiiweb.com/products/15905"
+    },
+    {
+      "title": "이치방쿠지 Mrs. GREEN APPLE ~SCENT OF WINTER~",
+      "category": "gacha",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 750,
+      "note": "일본 정가 · 1회 ¥750",
+      "source_url": "https://1kuji.com/products/mrsgreenapple4"
+    },
+    {
+      "title": "이치방쿠지 〈토이 스토리〉 Toys' Glorious Memories",
+      "category": "gacha",
+      "release_date": "2026-12-19",
+      "price_krw": null,
+      "price_jpy": 781,
+      "note": "일본 정가 · 1회 ¥781",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 귀멸의 칼날 ~남매의 귀~",
+      "category": "gacha",
+      "release_date": "2026-12-21",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/kimetsu31"
+    },
+    {
+      "title": "포켓몬 카드 MEGA 확장팩 「파동시커」 정식 발매",
+      "category": "card",
+      "release_date": "2026-12-23",
+      "price_krw": 45000,
+      "price_jpy": null,
+      "note": "1상자 45,000원 · 1팩 1,500원",
+      "source_url": null
+    },
+    {
+      "title": "이치방쿠지 신 테니스의 왕자 -나는 위로 갈 거야-",
+      "category": "gacha",
+      "release_date": "2026-12-24",
+      "price_krw": null,
+      "price_jpy": 800,
+      "note": "일본 정가 · 1회 ¥800",
+      "source_url": "https://1kuji.com/products/tenipuri4"
+    },
+    {
+      "title": "30MP 아리스 (메이드) — 블루 아카이브",
+      "category": "figure",
+      "release_date": "2026-12-26",
+      "price_krw": 72600,
+      "price_jpy": null,
+      "note": "국내 예상가 · 일본 정가 ¥6,050",
+      "source_url": null
+    },
+    {
+      "title": "라크스 클라인",
+      "category": "figure",
+      "release_date": "2026-12-26",
+      "price_krw": null,
+      "price_jpy": 3850,
+      "note": "일본 정가 · ¥3,850",
+      "source_url": "https://tamashiiweb.com/products/15983"
+    },
+    {
+      "title": "아스란 자라",
+      "category": "figure",
+      "release_date": "2026-12-26",
+      "price_krw": null,
+      "price_jpy": 3850,
+      "note": "일본 정가 · ¥3,850",
+      "source_url": "https://tamashiiweb.com/products/15981"
+    },
+    {
+      "title": "키라 야마토",
+      "category": "figure",
+      "release_date": "2026-12-26",
+      "price_krw": null,
+      "price_jpy": 3850,
+      "note": "일본 정가 · ¥3,850",
+      "source_url": "https://tamashiiweb.com/products/15982"
+    },
+    {
+      "title": "이치방쿠지 블루 아카이브 vol.4",
+      "category": "gacha",
+      "release_date": "2026-12-26",
+      "price_krw": null,
+      "price_jpy": 850,
+      "note": "일본 정가 · 1회 ¥850",
+      "source_url": "https://1kuji.com/products/bluearchive4"
+    },
+    {
+      "title": "이치방쿠지 해리 포터 ~Welcome to Hogwarts~",
+      "category": "gacha",
+      "release_date": "2026-12-26",
+      "price_krw": null,
+      "price_jpy": 790,
+      "note": "일본 정가 · 1회 ¥790",
+      "source_url": "https://1kuji.com/products/harrypotter6"
+    }
+  ]
+}

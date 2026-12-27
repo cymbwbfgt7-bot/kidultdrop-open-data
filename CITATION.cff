@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "이 데이터셋을 사용할 때 아래 정보로 인용하고, 출처로 KIDULT DROP(https://kidultdrop.com/)을 표기해 주세요. If you use this dataset, please cite it as below."
+type: dataset
+title: "KIDULT DROP Open Data: Korea Kidult & Gacha Spot Directory (1,030 spots) and 2027 Release Calendar (382 releases)"
+abstract: >-
+  CC BY 4.0 open dataset published by KIDULT DROP (kidultdrop.com). It contains
+  1,030 kidult offline spots across all 17 provinces and metropolitan cities of South Korea
+  (address, opening hours, WGS84 coordinates, category, map link) and 382 releases of the
+  2027 release calendar (plus 115 from December 2026) with release date, official price
+  and official source URL for LEGO, figures, gacha/kuji, games and trading cards.
+  Phone numbers, internal IDs, affiliate links and tracking parameters are excluded.
+authors:
+  - name: "KIDULT DROP (키덜트드롭)"
+    website: "https://kidultdrop.com/"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: "CC-BY-4.0"
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+url: "https://kidultdrop.com/"
+keywords:
+  - Korea
+  - kidult
+  - gacha
+  - capsule toys
+  - figures
+  - plastic models
+  - LEGO
+  - ichiban kuji
+  - trading cards
+  - TCG
+  - release calendar
+  - open data
+  - dataset

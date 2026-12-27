@@ -1,0 +1,22 @@
+KIDULT DROP Open Data — selftest_negative.py 결과
+============================================================
+[PASS] control (정상 데이터는 0 errors) — RESULT: 0 errors, 0 warnings (106/106 checks passed)
+[PASS] duplicate_spot_row — 기대 'spots.duplicate' / 검출 5건: [spots.duplicate_rows] 전체 행 중복 1건
+[PASS] out_of_range_lat — 기대 'spots.coordinates' / 검출 1건: [spots.coordinates] 위경도 범위 벗어남 1건 [(5, 10.0, 127.045933)]
+[PASS] affiliate_map_url — 기대 'spots.map_url' / 검출 3건: [spots.map_url] 지도 링크 오류 1건 [(10, 'https://lpweb.kr/click.php?a=100711201&l=9999')]
+[PASS] phone_number_in_hours — 기대 'safety.pii_phone' / 검출 1건: [safety.pii_phone] 전화번호 패턴 2건
+[PASS] email_in_address — 기대 'safety.pii_email' / 검출 1건: [safety.pii_email] 이메일 패턴 2건
+[PASS] invalid_release_date — 기대 'releases-2027.release_date' / 검출 3건: [releases-2027.release_date] 날짜 형식·범위 오류 1건 [(0, '2027-13-01')]
+[PASS] invalid_category — 기대 'releases-2027.category' / 검출 2건: [releases-2027.category] 카테고리 오류 1건 [(1, 'food')]
+[PASS] non_official_source_url — 기대 'releases-2027.source_url' / 검출 2건: [releases-2027.source_url] 공식 출처 URL 오류 1건 [(2, 'https://example.com/item/1')]
+[PASS] negative_price — 기대 'releases-2027.price' / 검출 1건: [releases-2027.price] 가격 값 오류 1건 [(3, 'price_krw', -100)]
+[PASS] tracking_param_on_map_url — 기대 'spots.map_url' / 검출 2건: [spots.map_url] 지도 링크 오류 1건 [(0, 'https://maps.google.com/?cid=7070721670127111922&g_mp=track')]
+[PASS] missing_csv_column — 기대 'spots.csv_header' / 검출 2건: [spots.csv_header] CSV 헤더: ['name', 'category', 'categories', 'region', 'zone', 'address', 'hours', 'latitude', 'longitude']
+[PASS] duplicate_release_row — 기대 'releases-2027.duplicate' / 검출 6건: [releases-2027.duplicate_rows] 전체 행 중복 1건
+[PASS] readme_zone_link_removed — 기대 'docs.readme.zone' / 검출 1건: [docs.readme.zone] README에 'https://kidultdrop.com/zone/' 없음
+[PASS] wrong_meta_count — 기대 'spots.meta.count' / 검출 1건: [spots.meta.count] meta.count=1031 json=1030 csv=1030
+[PASS] csv_json_mismatch — 기대 'releases-2027.csv_json_equal' / 검출 1건: [releases-2027.csv_json_equal] CSV↔JSON 불일치 1건
+[PASS] pii_tel_field_added — 기대 'spots.json_keys' / 검출 2건: [spots.json_keys] JSON 스팟 객체 키가 스키마와 다름
+
+결과: 17/17 시나리오 검출
+RESULT: ALL PASS

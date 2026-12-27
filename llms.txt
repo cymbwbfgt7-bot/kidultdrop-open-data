@@ -1,0 +1,34 @@
+# KIDULT DROP Open Data
+
+> 대한민국 키덜트·가챠 오프라인 매장 1,030곳과 2027년 신제품 발매 일정 382건(2026년 12월 115건 포함)을 담은 CC BY 4.0 공개 데이터셋. 발행처: 키덜트드롭 (KIDULT DROP, https://kidultdrop.com/).
+
+- 정의: 대한민국 전국 17개 시·도, 125개 상권의 가챠·피규어·쿠지·레고·TCG·게임·전자기기 오프라인 매장(주소·영업시간·위경도·카테고리·지도 링크)과 레고·피규어·가챠·쿠지·게임·카드의 발매일·정가·공식 출처 데이터.
+- 라이선스: CC BY 4.0 — 출처 표기(KIDULT DROP (키덜트드롭), https://kidultdrop.com/) 시 자유 이용.
+- 공개일: 2026-12-27 (v1.0.0). 매장 기준일 2026-12-16, 발매 일정 기준일 2026-12-27.
+- 제외: 전화번호·내부 ID·제휴 링크·추적 파라미터 0건.
+
+## Data
+
+- [gacha-spots-kr.csv](data/gacha-spots-kr.csv): 전국 키덜트·가챠 오프라인 매장 1,030행 (name, category, categories, region, zone, address, hours, latitude, longitude, map_url)
+- [gacha-spots-kr.json](data/gacha-spots-kr.json): 같은 내용의 JSON (meta + spots)
+- [releases-2027.csv](data/releases-2027.csv): 2027년 발매 일정 382행 (title, category, release_date, price_krw, price_jpy, note, source_url)
+- [releases-2027.json](data/releases-2027.json): 같은 내용의 JSON (meta + releases)
+- [releases-2026-12.csv](data/releases-2026-12.csv): 2026년 12월 발매 일정 115행
+- [releases-2026-12.json](data/releases-2026-12.json): 같은 내용의 JSON
+- [README.md](README.md): 요약 표·FAQ·데이터 사전·인용 방법
+- [CITATION.cff](CITATION.cff): 인용 정보 (CFF 1.2.0)
+- [validate_dataset.py](validate_dataset.py): 자동 검증기 (0 errors)
+
+## Source
+
+- [키덜트드롭](https://kidultdrop.com/): 발행처 — 레고·피규어·가챠·쿠지·TCG·게임 가격 비교·발매 정보
+- [성지 지도](https://kidultdrop.com/spot/): 매장 데이터 원본 화면 — 전국 키덜트·가챠 매장 지도
+- [발매 캘린더](https://kidultdrop.com/cal/): 발매 일정 원본 화면 — .ics 캘린더 구독 안내
+- [키덜트존](https://kidultdrop.com/zone/): 사용자 사진·컬렉션 커뮤니티
+
+## Quick answers
+
+- 매장이 가장 많은 상권: 홍대·연남·합정(서울) 94곳, 서면·부전(부산) 48곳, 수원 44곳, 동성로·중구(대구) 39곳, 용산(서울) 37곳
+- 시·도별 매장: 서울 353, 경기 204, 부산 103, 인천 69, 대구 58
+- 카테고리별 주력 매장: 피규어·프라모델 497, 가챠·캡슐토이 194, TCG 123, 레고 76, 쿠지 70, 게임 52, 전자기기 18
+- 2027년 발매: 382건 (레고 156, 피규어 102, 가챠·쿠지 69, 게임 52, 카드 3), 2027년 1월 195건

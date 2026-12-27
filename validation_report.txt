@@ -1,0 +1,123 @@
+KIDULT DROP Open Data — 검증 리포트 (2026-12-27)
+============================================================
+spots               : 1030
+regions             : 17
+zones               : 125
+releases_2027       : 382
+releases_2026_12    : 115
+releases_total      : 497
+------------------------------------------------------------
+[PASS] files.required
+[PASS] files.no_bom
+[PASS] spots.csv_header
+[PASS] spots.json_shape
+[PASS] spots.meta.count
+[PASS] spots.expected_count
+[PASS] spots.meta.license_url
+[PASS] spots.meta.attribution
+[PASS] spots.meta.version
+[PASS] spots.meta.date_published
+[PASS] spots.meta.license
+[PASS] spots.meta.website
+[PASS] spots.meta.source_page
+[PASS] spots.json_keys
+[PASS] spots.no_pii_fields
+[PASS] spots.csv_json_equal
+[PASS] spots.category
+[PASS] spots.region
+[PASS] spots.coordinates
+[PASS] spots.required_text
+[PASS] spots.hours_type
+[PASS] spots.map_url
+[PASS] spots.meta.region_count
+[PASS] spots.meta.zone_count
+[PASS] spots.meta.category_counts
+[PASS] spots.duplicate_rows
+[PASS] spots.duplicate_key
+[PASS] spots.duplicate_coord
+[PASS] releases-2027.csv_header
+[PASS] releases-2027.json_shape
+[PASS] releases-2027.meta.count
+[PASS] releases-2027.expected_count
+[PASS] releases-2027.meta.license_url
+[PASS] releases-2027.meta.attribution
+[PASS] releases-2027.meta.version
+[PASS] releases-2027.meta.date_published
+[PASS] releases-2027.meta.license
+[PASS] releases-2027.meta.website
+[PASS] releases-2027.meta.source_page
+[PASS] releases-2027.json_keys
+[PASS] releases-2027.csv_json_equal
+[PASS] releases-2027.release_date
+[PASS] releases-2027.category
+[PASS] releases-2027.title
+[PASS] releases-2027.price
+[PASS] releases-2027.source_url
+[PASS] releases-2027.meta.category_counts
+[PASS] releases-2027.meta.date_precision
+[PASS] releases-2027.meta.date_range
+[PASS] releases-2027.duplicate_rows
+[PASS] releases-2027.duplicate_key
+[PASS] releases-2026-12.csv_header
+[PASS] releases-2026-12.json_shape
+[PASS] releases-2026-12.meta.count
+[PASS] releases-2026-12.expected_count
+[PASS] releases-2026-12.meta.license_url
+[PASS] releases-2026-12.meta.attribution
+[PASS] releases-2026-12.meta.version
+[PASS] releases-2026-12.meta.date_published
+[PASS] releases-2026-12.meta.license
+[PASS] releases-2026-12.meta.website
+[PASS] releases-2026-12.meta.source_page
+[PASS] releases-2026-12.json_keys
+[PASS] releases-2026-12.csv_json_equal
+[PASS] releases-2026-12.release_date
+[PASS] releases-2026-12.category
+[PASS] releases-2026-12.title
+[PASS] releases-2026-12.price
+[PASS] releases-2026-12.source_url
+[PASS] releases-2026-12.meta.category_counts
+[PASS] releases-2026-12.meta.date_precision
+[PASS] releases-2026-12.meta.date_range
+[PASS] releases-2026-12.duplicate_rows
+[PASS] releases-2026-12.duplicate_key
+[PASS] releases.total_count
+[PASS] releases.cross_file_duplicates
+[PASS] safety.forbidden_tokens
+[PASS] safety.https_only
+[PASS] safety.pii_phone
+[PASS] safety.pii_email
+[PASS] safety.pii_rrn
+[PASS] safety.pii_card
+[PASS] safety.url_hosts
+[PASS] docs.README.md
+[PASS] docs.LICENSE
+[PASS] docs.CITATION.cff
+[PASS] docs.validate_dataset.py
+[PASS] docs.readme.site
+[PASS] docs.readme.spot
+[PASS] docs.readme.cal
+[PASS] docs.readme.zone
+[PASS] docs.readme.license
+[PASS] docs.readme.ics
+[PASS] docs.readme.citation
+[PASS] docs.readme.spots_file
+[PASS] docs.readme.releases_file
+[PASS] docs.readme.count_spots
+[PASS] docs.readme.count_2027
+[PASS] docs.readme.count_total
+[PASS] docs.readme.no_affiliate_tokens
+[PASS] docs.llms_txt
+[PASS] docs.license_cc_by_4
+[PASS] docs.citation_cff_version
+[PASS] docs.citation_cff_required
+[PASS] docs.citation_cff_license
+[PASS] docs.citation_cff_url
+[PASS] source.spots_count
+[PASS] source.spots_key_match
+[PASS] source.spots_fields_preserved
+[PASS] source.calendar_total
+[PASS] source.calendar_key_match
+[PASS] source.calendar_src_match
+------------------------------------------------------------
+RESULT: 0 errors, 0 warnings (112/112 checks passed)
